@@ -36,12 +36,14 @@ Rules:
 
 ```bash
 npm install                     # tailwindcss, @tailwindcss/cli, @tailwindcss/typography, alpinejs, pagefind
-hugo server -D                  # dev at http://localhost:1313 (CMS at /admin/)
+npm run dev                     # hugo server -D --renderToMemory → http://localhost:1313 (CMS at /admin/); never writes public/
 npm run build                   # hugo --gc --minify && npx pagefind --site public
 npm run check                   # build + htmltest (broken links) — run before calling any task done
 ```
 
-Cloudflare Pages build settings: build command `npm run build`, output `public`, env `HUGO_VERSION=0.170.0`, `NODE_VERSION` = current LTS.
+Cloudflare Pages build settings: build command `npm run build`, output `public`, env `HUGO_VERSION=0.170.0`, `NODE_VERSION=22`. Every push to `main` deploys (and every CMS save is a commit to `main`).
+
+Progress log, decisions and next steps: `docs/progress.md` (keep it updated when something significant changes).
 
 ## 4. Repo structure
 
@@ -215,6 +217,10 @@ Spend boldness in one place: the **home hero "systems map"** — an inline SVG s
 - JS: progressive enhancement — every page must work with JS disabled except embeds and the palette.
 - All UI strings via `{{ i18n "key" }}`.
 - Site constants (WhatsApp, HubSpot IDs, legal entity) from `data/site.yaml` only.
+- Internal links: `partial "functions/url.html" "/book-a-call/"` (resolves the page in the current language, falls back to English for English-only pages). Never pipe a hard-coded path to `relURL`. Nav items in `hugo.yaml` use `page:` content paths.
+- Translatable data files: read through `partial "functions/data.html" "stats"` (uses `data/lang/<lang>/<name>.yaml` when present). Keep yes/partial/no and numbers identical across languages.
+- Avatars and other decorative images next to their text label use `alt=""` (htmltest allows empty alt, not missing alt).
+- Case-study result labels ≤ ~26 characters so they fit one line in the 4-across results row; shorten wording rather than changing the grid.
 
 ## 9. SEO, AEO & GEO
 
@@ -230,7 +236,11 @@ Spend boldness in one place: the **home hero "systems map"** — an inline SVG s
 - **E-E-A-T:** author pages with credentials; visible `lastmod` ("Updated …") from Git (`enableGitInfo: true`).
 - **AI crawlers:** `robots.txt` allows search and AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended); disallows `/admin/`.
 - **`/llms.txt`:** custom Hugo output format on home listing services, use cases, case studies, and top posts with one-line descriptions.
-- Hugo built-ins: `sitemap.xml`, RSS for `/insights/`.
+- Hugo built-ins: `sitemap.xml` (index → `/en/sitemap.xml` + `/id/sitemap.xml`; submit `/sitemap.xml`), RSS for `/insights/`.
+- **Multilingual:** `hreflang` for every translation + `x-default` = English; `og:locale` per language; `/llms.txt` and `/id/llms.txt`. Indonesian URLs use keyword-led Indonesian slugs (`/id/layanan/implementasi-erp/`); don't change a published slug without a redirect.
+- **Share images:** generated per page at build time (`_partials/functions/og-image.html`, `assets/images/og/base.png`, Plus Jakarta Sans TTFs in `assets/fonts/`). A page bundle `cover` overrides it; home keeps `og-default.png`. Case studies show their first result on the image.
+- **Authors:** insights are authored by a named person (currently Arman Rizal) with photo, role and LinkedIn; avoid generic team authors.
+- Cloudflare: keep *Block AI bots* off and don't let Cloudflare manage `robots.txt`.
 - Internal linking: every post links to its service pillar; every service page links to ≥ 3 posts once available.
 
 ## 10. Integrations
@@ -239,11 +249,15 @@ Spend boldness in one place: the **home hero "systems map"** — an inline SVG s
 - Load forms/meetings embeds **only** on `/book-a-call/` and `/contact/`, lazily, from IDs in `data/site.yaml`.
 - Form fields: name, work email, company, company size, service (4 options + "Not sure"), budget range (IDR), timeline, message.
 - HubSpot tracking code loads only after analytics consent.
-- Redirect to `/thank-you/` after submit.
+- Uses HubSpot's new form embed (`hs-form-frame` + `js-<region>.hsforms.net/forms/embed/<portal>.js`, region from `data/site.yaml`, currently `na2`). It renders in an iframe, so site CSS can't style it (styling needs a paid HubSpot plan); the redirect to `/thank-you/` is set in the form's HubSpot settings, not in code.
 
 **WhatsApp:** `https://wa.me/<number>?text=<prefilled, URL-encoded>`; number from `data/site.yaml`. Prefill text varies by page (service name included on service pages).
 
-**Pagefind:** index only `main` content; exclude nav/footer with `data-pagefind-ignore`; palette opens with `Ctrl/⌘K` and from a header search button.
+**Pagefind:** index only `main` content; exclude nav/footer with `data-pagefind-ignore`; palette opens with `Ctrl/⌘K` and from a header search button. Pagefind searches in a Web Worker: pass plain objects (`Alpine.raw`), never Alpine proxies. Search only works on a built site (`npm run build`), not on `npm run dev`.
+
+**Analytics:** Cloudflare Web Analytics (cookieless) is the baseline. When paid ads start, add GA4 + Google Ads tag + Meta Pixel behind a separate "Marketing" consent category with Google Consent Mode v2, update the CSP and privacy policy. Track conversions: form submit (`/thank-you/`), meeting booked, WhatsApp click.
+
+**Social profiles:** link a profile in the footer and `Organization.sameAs` only once it's active (currently LinkedIn only).
 
 ## 11. Security, privacy & legal
 
@@ -251,7 +265,10 @@ Spend boldness in one place: the **home hero "systems map"** — an inline SVG s
 - CSP: build from HubSpot's published domain list; ship as `Content-Security-Policy-Report-Only` first, enforce after a clean week.
 - `/.well-known/security.txt` + `/security/` responsible-disclosure page (we sell cybersecurity — this must be exemplary).
 - Privacy policy aligned with Indonesia's Personal Data Protection Law (UU PDP No. 27/2022). TODO: legal review.
-- `/admin/` is `noindex`; no secrets in the repo (OAuth secrets live in Cloudflare Worker env vars).
+- `/admin/` is `noindex`; no secrets in the repo (OAuth secrets live in Cloudflare Worker env vars). `/admin/*` (on `navez.tech` and `*.pages.dev`) is behind Cloudflare Access.
+- `Cross-Origin-Opener-Policy` must stay `same-origin-allow-popups`: `same-origin` breaks the CMS GitHub login popup.
+- When adding a third-party script or embed, add its domains to the report-only CSP (currently HubSpot incl. na2, Google reCAPTCHA, Cloudflare Web Analytics).
+- DNS verification records (Google, Bing, etc.) must be **DNS only** (grey cloud), never proxied.
 
 ## 12. Quality bar (definition of done)
 
@@ -275,10 +292,13 @@ Spend boldness in one place: the **home hero "systems map"** — an inline SVG s
 
 ## 14. Open items
 
-- [ ] Final brand palette, logo, and positioning line
-- [ ] Legal entity details (PT name, NIB, address) for footer/schema
-- [ ] HubSpot portal/form IDs and meetings URL
-- [ ] WhatsApp business number
-- [ ] 3 case studies' content and approvals
-- [ ] ERP platforms we actually implement (for the ERP service page)
-- [ ] Analytics choice beyond HubSpot (e.g. Cloudflare Web Analytics, cookieless)
+- [ ] Final brand palette and positioning line (logo colours in use for now)
+- [x] Legal entity details (PT. Navez Karsa Labs, address) — NIB still to add (hidden while empty)
+- [x] HubSpot portal/form IDs and meetings URL
+- [x] WhatsApp business number
+- [x] 3 case studies' content — client approvals still to confirm
+- [x] ERP platforms we actually implement (Odoo, Accurate, Jurnal)
+- [x] Analytics choice beyond HubSpot (Cloudflare Web Analytics, cookieless; GA4/pixels when ads start)
+- [ ] Legal review of privacy and terms (EN), then Indonesian legal pages
+
+See `docs/progress.md` for the full next-steps list.
