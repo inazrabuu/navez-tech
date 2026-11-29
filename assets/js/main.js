@@ -394,11 +394,13 @@ function initCountUp() {
       const { prefix, target, decimals, suffix, final } = el._count;
       const start = performance.now();
       const dur = 900;
+      el.style.fontVariantNumeric = "tabular-nums"; // steady width while counting; normal glyphs after
       const step = (now) => {
         const t = Math.min(1, (now - start) / dur);
         const v = target * (1 - Math.pow(1 - t, 3)); // ease-out
         el.textContent = t < 1 ? prefix + v.toFixed(decimals) + suffix : final;
         if (t < 1) requestAnimationFrame(step);
+        else el.style.fontVariantNumeric = "";
       };
       requestAnimationFrame(step);
     });

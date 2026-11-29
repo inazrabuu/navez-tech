@@ -12,7 +12,7 @@
       {{- range $d.items }}
       <div class="flex flex-col-reverse items-center justify-end bg-white p-6 text-center md:p-8">
         <dt class="mt-2 text-sm text-ink-soft">{{ .label }}</dt>
-        <dd data-countup class="text-3xl font-bold tracking-tight tabular-nums whitespace-nowrap text-ink min-[360px]:text-4xl md:text-5xl">{{ .value }}</dd>
+        <dd data-countup class="text-3xl font-bold tracking-tight whitespace-nowrap text-ink min-[360px]:text-4xl md:text-5xl">{{ .value }}</dd>
       </div>
       {{- end }}
     </dl>
