@@ -6,7 +6,7 @@
 */ -}}
 {{- $p := .page -}}
 {{- $lvl := or .headingLevel 3 -}}
-<article class="group relative flex h-full flex-col overflow-hidden rounded-card border border-line bg-white transition-colors hover:border-brand/50">
+<article class="group relative flex h-full flex-col overflow-hidden rounded-card border border-line bg-white transition-[border-color,box-shadow,transform] duration-200 ease-out hover:border-brand/50 hover:shadow-lg hover:shadow-ink/5 motion-safe:hover:-translate-y-1">
   {{- with $p.Params.cover }}{{ with $p.Resources.Get . }}
   {{ partial "components/image.html" (dict "image" . "alt" "" "sizes" "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw" "ratio" "16x9" "class" "aspect-video w-full object-cover") }}
   {{- end }}{{ end }}

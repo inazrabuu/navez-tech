@@ -18,7 +18,7 @@
       </div>
       {{- with $m }}
       <div class="flex flex-col justify-center bg-brand-deep p-8 text-white md:p-12">
-        <p class="text-5xl font-bold tracking-tight whitespace-nowrap md:text-6xl">{{ .metric }}</p>
+        <p data-countup class="text-5xl font-bold tracking-tight tabular-nums whitespace-nowrap md:text-6xl">{{ .metric }}</p>
         <p class="mt-3 text-lg text-white/80">{{ .label }}</p>
       </div>
       {{- end }}

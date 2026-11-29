@@ -180,7 +180,8 @@
   }
   .sysmap-link {
     stroke-dasharray: 4 6;
-    animation: sysmap-flow 1.6s linear 900ms 3;
+    /* Intro, then a slow continuous flow so the map feels alive (no-preference only). */
+    animation: sysmap-flow 2.8s linear 900ms infinite;
   }
   .sysmap-shield {
     stroke-dasharray: 100;

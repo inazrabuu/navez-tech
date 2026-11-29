@@ -198,7 +198,7 @@ Spend boldness in one place: the **home hero "systems map"** — an inline SVG s
 - Numbered markers (01, 02…) only for real sequences (process steps).
 - No ALL-CAPS eyebrow labels; section eyebrows in sentence case and only where they aid scanning.
 - No single-word colour/italic highlights in headlines.
-- No scroll-triggered fade-up on every section; motion only on user action or the one hero moment.
+- No scroll-triggered fade-up on every section, and never hide content until JS runs. Allowed motion: the hero systems map (intro + slow continuous data flow), hover/press micro-interactions (cards lift 4px with border + soft shadow, arrows nudge, buttons press), and one-time count-up of metrics (`data-countup`; HTML always holds the final value). All motion via `transform`/`translate`/`opacity`, `motion-safe:` only, no animation libraries (GSAP, Lenis etc.); JS stays within the 50 KB budget.
 - Comparison table: use text + icon (Yes / Partial / No), never colour alone.
 - Photography: real team/office/work photos preferred; no generic stock handshakes.
 

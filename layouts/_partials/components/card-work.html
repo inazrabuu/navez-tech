@@ -4,7 +4,7 @@
     page Page  work page
 */ -}}
 {{- $p := .page -}}
-<article class="group relative flex h-full flex-col overflow-hidden rounded-card border border-line bg-white transition-colors hover:border-brand/50">
+<article class="group relative flex h-full flex-col overflow-hidden rounded-card border border-line bg-white transition-[border-color,box-shadow,transform] duration-200 ease-out hover:border-brand/50 hover:shadow-lg hover:shadow-ink/5 motion-safe:hover:-translate-y-1">
   {{- with $p.Params.cover }}{{ with $p.Resources.Get . }}
   {{ partial "components/image.html" (dict "image" . "alt" "" "sizes" "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw" "ratio" "16x9" "class" "aspect-video w-full object-cover") }}
   {{- end }}{{ end }}
@@ -16,6 +16,6 @@
     {{- with index ($p.Params.results | default slice) 0 }}
     <p class="mt-4 flex items-center gap-3"><span class="shrink-0 text-2xl leading-none font-bold whitespace-nowrap text-brand">{{ .metric }}</span><span class="text-sm leading-snug text-ink-soft">{{ .label }}</span></p>
     {{- end }}
-    <span class="mt-auto inline-flex items-center gap-1.5 pt-5 text-sm font-semibold text-brand" aria-hidden="true">{{ i18n "read_case_study" }} {{ partial "components/icon.html" (dict "name" "arrow-right" "class" "size-4") }}</span>
+    <span class="mt-auto inline-flex items-center gap-1.5 pt-5 text-sm font-semibold text-brand" aria-hidden="true">{{ i18n "read_case_study" }} {{ partial "components/icon.html" (dict "name" "arrow-right" "class" "size-4 transition-transform duration-200 ease-out motion-safe:group-hover:translate-x-1") }}</span>
   </div>
 </article>

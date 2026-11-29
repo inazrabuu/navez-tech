@@ -339,6 +339,41 @@ function initConsent() {
   });
 }
 
+/* ------------------------------------------------------------------
+   Count-up numbers ([data-countup]). The HTML always holds the final
+   value (no-JS, crawlers, screen readers); when the number scrolls into
+   view it counts up once from zero. Skipped for reduced motion and for
+   values without a number worth counting ("< 1 hr", "Same day").
+------------------------------------------------------------------- */
+function initCountUp() {
+  if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const els = [...document.querySelectorAll("[data-countup]")].filter((el) => {
+    const m = el.textContent.trim().match(/^([^\d]*)(\d+(?:\.\d+)?)(.*)$/);
+    if (!m || parseFloat(m[2]) < 2 || /^\s*</.test(m[1])) return false;
+    el._count = { prefix: m[1], target: parseFloat(m[2]), decimals: (m[2].split(".")[1] || "").length, suffix: m[3], final: el.textContent };
+    return true;
+  });
+  if (!els.length) return;
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((en) => {
+      if (!en.isIntersecting) return;
+      io.unobserve(en.target);
+      const el = en.target;
+      const { prefix, target, decimals, suffix, final } = el._count;
+      const start = performance.now();
+      const dur = 900;
+      const step = (now) => {
+        const t = Math.min(1, (now - start) / dur);
+        const v = target * (1 - Math.pow(1 - t, 3)); // ease-out
+        el.textContent = t < 1 ? prefix + v.toFixed(decimals) + suffix : final;
+        if (t < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    });
+  }, { threshold: 0.6 });
+  els.forEach((el) => io.observe(el));
+}
+
 /* ------------------------------------------------------------------ */
 window.Alpine = Alpine;
 Alpine.start();
@@ -347,3 +382,4 @@ initDrawers();
 initPalette();
 initHubSpot();
 initConsent();
+initCountUp();

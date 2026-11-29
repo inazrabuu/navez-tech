@@ -12,7 +12,8 @@
 */ -}}
 {{- $variant := or .variant "primary" -}}
 {{- $size := or .size "md" -}}
-{{- $base := "inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-colors duration-150 whitespace-nowrap" -}}
+{{- /* Micro-interactions: colour change on hover, slight press on click, trailing arrow nudges (all motion-safe). */ -}}
+{{- $base := "group/btn inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-[color,background-color,border-color,transform] duration-150 whitespace-nowrap motion-safe:active:scale-[0.97]" -}}
 {{- $sizes := dict
   "sm" "min-h-10 px-4 text-sm"
   "md" "min-h-11 px-5 text-[0.9375rem]"
@@ -32,6 +33,6 @@
 <a href="{{ .url }}" class="{{ $cls }}"{{ if .external }} target="_blank" rel="noopener"{{ end }}{{ with .attrs }} {{ . | safeHTMLAttr }}{{ end }}>
   {{- if and .icon $leading }}{{ partial "components/icon.html" (dict "name" .icon "class" "size-5") }}{{ end -}}
   <span>{{ .label }}</span>
-  {{- if and .icon (not $leading) }}{{ partial "components/icon.html" (dict "name" .icon "class" "size-4") }}{{ end -}}
+  {{- if and .icon (not $leading) }}{{ partial "components/icon.html" (dict "name" .icon "class" "size-4 transition-transform duration-200 ease-out motion-safe:group-hover/btn:translate-x-0.5") }}{{ end -}}
 </a>
 {{- /**/ -}}
