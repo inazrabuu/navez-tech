@@ -1,7 +1,7 @@
 # navez.tech — progress
 
 Snapshot of where the website stands, the decisions behind it, and what is next.
-Last updated: 2026-11-28. Lasting rules live in `CLAUDE.md`; this file is the running log.
+Last updated: 2026-11-29. Lasting rules live in `CLAUDE.md`; this file is the running log.
 
 ## Current state
 
@@ -11,13 +11,14 @@ Repo: `github.com/inazrabuu/navez-tech` (branch `main`), deployed by Cloudflare 
 | Area | Status |
 |---|---|
 | Site build | Hugo 0.170 + Tailwind v4. `npm run check` passes (build, Pagefind, htmltest). 55 EN + 51 ID pages. |
-| Quality | Lighthouse mobile on live EN pages: Performance 98–100, Accessibility 100, Best Practices 100, SEO 100. ID pages (local): A11y/BP/SEO 100. |
+| Quality | Lighthouse mobile, live, after the motion work (2026-11-29): EN home Performance 98 (LCP 1.9 s), ID home 100 (LCP 1.3 s); Accessibility, Best Practices and SEO 100; CLS 0, TBT 0 ms. Own JS 33.8 KB gzipped (budget 50 KB), CSS ~18 KB. |
 | Languages | English main; Indonesian under `/id/` with Indonesian slugs. All pages translated except privacy, terms, security (English-only, linked from ID pages). |
 | CMS | Sveltia at `/admin/`, GitHub backend, OAuth via `sveltia-cms-auth.inazrabuu.workers.dev`. EN + ID locales. `/admin/*` behind Cloudflare Access (Cloudflare account login). |
 | Forms / booking | HubSpot (portal 248027747, region na2): qualifier form on `/contact/` and "Send details" tab of `/book-a-call/`; Meetings calendar on `/book-a-call/`. |
 | Search | Pagefind, separate EN and ID indexes; ⌘K palette works on production. |
 | SEO / AEO | JSON-LD on all page types, hreflang EN↔ID, sitemap index (`/sitemap.xml` → `/en/` + `/id/`), `llms.txt` per language, AI crawlers allowed, per-page generated share images. Bing Webmaster verification in progress. |
 | Analytics | Cloudflare Web Analytics (cookieless) is active via Pages. HubSpot tracking loads only after analytics consent. No GA4 / ad pixels yet. |
+| Motion | CSS-first, no animation libraries: card lift + arrow nudges, button press, one-time count-up of metrics, page-to-page view transitions, easing mega menu/drawer/palette, smooth FAQ, header shadow on scroll, growing nav/footer underlines, process accent bars on scroll, HubSpot loading skeletons, interactive hero systems map with cursor light. All motion-safe; nothing hidden waiting for JS. Rules in CLAUDE.md §7. |
 
 ### Content
 
@@ -55,6 +56,8 @@ Company details on the site: PT. Navez Karsa Labs, Jl. Kalibata Selatan 1A No. 1
 | 2026-11-22 | Arman Rizal is the author of all insights; generic "navez.tech team" author removed | Named expert is stronger for E-E-A-T and AI search. |
 | 2026-11-24 | Indonesian version: whole site at once, legal pages English-only, Indonesian slugs | Home page pulls use cases/case studies/insights, so partial translation would leave empty sections. |
 | 2026-11-25–27 | Indonesian tone: friendly, conversational, "Anda", no semicolons ("Ngobrol yuk", "Cara kerja kami", "satu partner", "Yuk, rancang sistem berikutnya bersama kami") | Owner feedback: first translation read too formal. |
+| 2026-11-29 | Animation: no GSAP/Motion/Lenis; CSS-first micro-interactions and state transitions, ~0.6 KB JS total | GSAP alone would exceed the 50 KB JS budget and isn't open source; Lenis hurts scrolling on low-end Android and clashes with dialogs/embeds; fade-up reveals risk LCP. Like-for-like Lighthouse showed zero cost. |
+| 2026-11-29 | Featured case study stays manually chosen (no rotation) | Owner prefers to switch it by hand (`featured` + `weight` in the CMS). |
 
 ## Next steps
 
