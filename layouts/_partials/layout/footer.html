@@ -22,20 +22,20 @@
           <h2 class="text-sm font-semibold text-white">{{ i18n "nav_services" }}</h2>
           <ul class="mt-4 grid gap-1 text-sm">
             {{- range $services }}
-            <li><a class="inline-flex min-h-9 items-center hover:text-white hover:underline" href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+            <li><a class="inline-flex min-h-9 items-center hover:text-white" href="{{ .RelPermalink }}"><span class="link-grow">{{ .Title }}</span></a></li>
             {{- end }}
-            <li><a class="inline-flex min-h-9 items-center hover:text-white hover:underline" href="{{ partial "functions/url.html" "/use-cases/" }}">{{ i18n "nav_use_cases" }}</a></li>
+            <li><a class="inline-flex min-h-9 items-center hover:text-white" href="{{ partial "functions/url.html" "/use-cases/" }}"><span class="link-grow">{{ i18n "nav_use_cases" }}</span></a></li>
           </ul>
         </div>
         <div>
           <h2 class="text-sm font-semibold text-white">{{ i18n "footer_company" }}</h2>
           <ul class="mt-4 grid gap-1 text-sm">
-            <li><a class="inline-flex min-h-9 items-center hover:text-white hover:underline" href="{{ partial "functions/url.html" "/about/" }}">{{ i18n "nav_about" }}</a></li>
-            <li><a class="inline-flex min-h-9 items-center hover:text-white hover:underline" href="{{ partial "functions/url.html" "/work/" }}">{{ i18n "nav_work" }}</a></li>
-            <li><a class="inline-flex min-h-9 items-center hover:text-white hover:underline" href="{{ partial "functions/url.html" "/insights/" }}">{{ i18n "nav_insights" }}</a></li>
-            <li><a class="inline-flex min-h-9 items-center hover:text-white hover:underline" href="{{ partial "functions/url.html" "/glossary/" }}">{{ i18n "nav_glossary" }}</a></li>
-            <li><a class="inline-flex min-h-9 items-center hover:text-white hover:underline" href="{{ partial "functions/url.html" "/contact/" }}">{{ i18n "nav_contact" }}</a></li>
-            <li><a class="inline-flex min-h-9 items-center hover:text-white hover:underline" href="{{ partial "functions/url.html" "/book-a-call/" }}">{{ i18n "cta_book_call" }}</a></li>
+            <li><a class="inline-flex min-h-9 items-center hover:text-white" href="{{ partial "functions/url.html" "/about/" }}"><span class="link-grow">{{ i18n "nav_about" }}</span></a></li>
+            <li><a class="inline-flex min-h-9 items-center hover:text-white" href="{{ partial "functions/url.html" "/work/" }}"><span class="link-grow">{{ i18n "nav_work" }}</span></a></li>
+            <li><a class="inline-flex min-h-9 items-center hover:text-white" href="{{ partial "functions/url.html" "/insights/" }}"><span class="link-grow">{{ i18n "nav_insights" }}</span></a></li>
+            <li><a class="inline-flex min-h-9 items-center hover:text-white" href="{{ partial "functions/url.html" "/glossary/" }}"><span class="link-grow">{{ i18n "nav_glossary" }}</span></a></li>
+            <li><a class="inline-flex min-h-9 items-center hover:text-white" href="{{ partial "functions/url.html" "/contact/" }}"><span class="link-grow">{{ i18n "nav_contact" }}</span></a></li>
+            <li><a class="inline-flex min-h-9 items-center hover:text-white" href="{{ partial "functions/url.html" "/book-a-call/" }}"><span class="link-grow">{{ i18n "cta_book_call" }}</span></a></li>
           </ul>
         </div>
       </nav>
@@ -46,7 +46,7 @@
         <ul class="mt-4 grid gap-3 text-sm">
           {{- range . }}
           <li>
-            <a class="hover:text-white hover:underline" href="{{ .RelPermalink }}">{{ .Title }}</a>
+            <a class="hover:text-white" href="{{ .RelPermalink }}"><span class="link-grow">{{ .Title }}</span></a>
             <span class="mt-0.5 block text-xs text-white/60"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_medium" }}</time></span>
           </li>
           {{- end }}
@@ -62,7 +62,7 @@
         <p class="font-semibold text-white">{{ $s.legal_name }}</p>
         {{- with $s.nib }}<p>{{ i18n "footer_nib" }}: {{ . }}</p>{{ end }}
         <p class="flex gap-2">{{ partial "components/icon.html" (dict "name" "map-pin" "class" "mt-0.5 size-4") }}<span>{{ $s.address.street }}, {{ $s.address.locality }}{{ with $s.address.postal_code }} {{ . }}{{ end }}, Indonesia</span></p>
-        <p class="flex gap-2">{{ partial "components/icon.html" (dict "name" "mail" "class" "mt-0.5 size-4") }}<a class="hover:text-white hover:underline" href="mailto:{{ $s.email }}">{{ $s.email }}</a></p>
+        <p class="flex gap-2">{{ partial "components/icon.html" (dict "name" "mail" "class" "mt-0.5 size-4") }}<a class="hover:text-white" href="mailto:{{ $s.email }}"><span class="link-grow">{{ $s.email }}</span></a></p>
       </address>
       <div class="flex items-start gap-2 md:justify-end">
         {{- with site.Params.social.linkedin }}
@@ -77,10 +77,10 @@
         {{ partial "components/lang-switch.html" (dict "page" $ "tone" "dark") }}
       </div>
       <ul class="flex flex-wrap gap-x-5 gap-y-1">
-        <li><a class="inline-flex min-h-9 items-center hover:text-white hover:underline" href="{{ partial "functions/url.html" "/privacy/" }}">{{ i18n "nav_privacy" }}</a></li>
-        <li><a class="inline-flex min-h-9 items-center hover:text-white hover:underline" href="{{ partial "functions/url.html" "/terms/" }}">{{ i18n "nav_terms" }}</a></li>
-        <li><a class="inline-flex min-h-9 items-center hover:text-white hover:underline" href="{{ partial "functions/url.html" "/security/" }}">{{ i18n "nav_security" }}</a></li>
-        <li><button type="button" class="inline-flex min-h-9 items-center hover:text-white hover:underline" data-cc="show-preferencesModal" data-consent-settings hidden>{{ i18n "consent_settings" }}</button></li>
+        <li><a class="inline-flex min-h-9 items-center hover:text-white" href="{{ partial "functions/url.html" "/privacy/" }}"><span class="link-grow">{{ i18n "nav_privacy" }}</span></a></li>
+        <li><a class="inline-flex min-h-9 items-center hover:text-white" href="{{ partial "functions/url.html" "/terms/" }}"><span class="link-grow">{{ i18n "nav_terms" }}</span></a></li>
+        <li><a class="inline-flex min-h-9 items-center hover:text-white" href="{{ partial "functions/url.html" "/security/" }}"><span class="link-grow">{{ i18n "nav_security" }}</span></a></li>
+        <li><button type="button" class="inline-flex min-h-9 items-center hover:text-white" data-cc="show-preferencesModal" data-consent-settings hidden><span class="link-grow">{{ i18n "consent_settings" }}</span></button></li>
       </ul>
     </div>
   </div>

@@ -3,7 +3,7 @@
   queries the Pagefind index. Quick links are shown when the query is empty.
   Context: Page (unused).
 */ -}}
-<dialog id="palette" class="mx-auto mt-[10vh] w-[min(40rem,calc(100vw-2rem))] max-w-none rounded-card bg-white p-0 text-ink shadow-[0_30px_60px_-30px_rgb(10_22_48/0.5)]" aria-label="{{ i18n "search" }}" x-data="palette" @close="reset()" data-pagefind-ignore="all">
+<dialog id="palette" class="palette-dialog mx-auto mt-[10vh] w-[min(40rem,calc(100vw-2rem))] max-w-none rounded-card bg-white p-0 text-ink shadow-[0_30px_60px_-30px_rgb(10_22_48/0.5)]" aria-label="{{ i18n "search" }}" x-data="palette" @close="reset()" data-pagefind-ignore="all">
   <div class="flex items-center gap-3 border-b border-line px-4">
     {{ partial "components/icon.html" (dict "name" "search" "class" "size-5 text-ink-soft") }}
     <label for="palette-input" class="sr-only">{{ i18n "search_label" }}</label>

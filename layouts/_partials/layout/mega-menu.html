@@ -7,11 +7,11 @@
 */ -}}
 {{- $inServices := eq .page.Section "services" -}}
 <details class="group" data-mega-menu>
-  <summary class="inline-flex min-h-11 list-none items-center gap-1 rounded-control px-3 text-[0.9375rem] font-medium text-ink hover:bg-surface{{ if $inServices }} text-brand{{ end }}">
-    {{ i18n "nav_services" }}
+  <summary class="inline-flex min-h-11 list-none items-center gap-1 rounded-control px-3 text-[0.9375rem] font-medium text-ink{{ if $inServices }} text-brand{{ end }}">
+    <span class="link-grow">{{ i18n "nav_services" }}</span>
     {{ partial "components/icon.html" (dict "name" "chevron-down" "class" "size-4 transition-transform group-open:rotate-180") }}
   </summary>
-  <div class="absolute top-full left-0 mt-3 w-[min(46rem,calc(100vw-4rem))] rounded-card border border-line bg-white p-3 shadow-[0_18px_40px_-24px_rgb(10_22_48/0.35)]">
+  <div class="mega-panel absolute top-full left-0 mt-3 w-[min(46rem,calc(100vw-4rem))] rounded-card border border-line bg-white p-3 shadow-[0_18px_40px_-24px_rgb(10_22_48/0.35)]">
     <div class="grid gap-3 md:grid-cols-[1fr_15rem]">
       <ul class="grid gap-1 sm:grid-cols-2">
         {{- range .services }}

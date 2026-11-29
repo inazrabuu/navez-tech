@@ -4,7 +4,7 @@
 */ -}}
 {{- $services := (site.GetPage "/services").Pages.ByWeight -}}
 {{- $current := . -}}
-<header class="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/85" data-pagefind-ignore="all">
+<header class="site-header sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/85" data-pagefind-ignore="all">
   <div class="mx-auto flex h-16 max-w-site items-center gap-4 px-4 sm:px-6 lg:h-[4.5rem] lg:px-8">
     <a href="{{ partial "functions/url.html" "/" }}" class="-m-1 flex shrink-0 items-center rounded-control p-1 text-ink" aria-label="{{ hugo.Data.site.brand_name }}: {{ i18n "home" }}">
       {{- /* Full wordmark at every width so "naveztech" is always readable (~152px wide at h-6, fits 320px screens). */}}
@@ -20,7 +20,7 @@
         {{- $u := partial "functions/url.html" .page }}
         {{- $active := hasPrefix $current.RelPermalink $u }}
         <li>
-          <a href="{{ $u }}" class="inline-flex min-h-11 items-center rounded-control px-3 text-[0.9375rem] font-medium text-ink hover:bg-surface{{ if $active }} text-brand{{ end }}"{{ if $active }} aria-current="page"{{ end }}>{{ i18n .key }}</a>
+          <a href="{{ $u }}" class="inline-flex min-h-11 items-center rounded-control px-3 text-[0.9375rem] font-medium text-ink{{ if $active }} text-brand{{ end }}"{{ if $active }} aria-current="page"{{ end }}><span class="link-grow">{{ i18n .key }}</span></a>
         </li>
         {{- end }}
       </ul>

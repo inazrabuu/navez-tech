@@ -18,7 +18,7 @@
       </div>
       <div class="divide-y divide-line border-y border-line{{ if $.narrow }} mt-6 max-w-prose{{ end }}">
         {{- range . }}
-        <details class="group">
+        <details class="faq-item group">
           <summary class="flex min-h-14 items-center justify-between gap-4 py-4 text-lg font-semibold text-ink">
             <span>{{ .q }}</span>
             <span class="inline-flex size-8 shrink-0 items-center justify-center rounded-full border border-line text-ink-soft transition-transform group-open:rotate-180">{{ partial "components/icon.html" (dict "name" "chevron-down" "class" "size-4") }}</span>

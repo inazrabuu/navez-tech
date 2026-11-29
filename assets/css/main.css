@@ -25,6 +25,11 @@
   --radius-panel: 1.5rem; /* hero panel, CTA bands */
 
   --container-site: 76rem;
+
+  /* Motion: one easing curve and timing for every hover, menu and transition. */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1); /* used by `ease-out` utilities */
+  --default-transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  --default-transition-duration: 200ms;
 }
 
 /* ------------------------------------------------------------------
@@ -226,5 +231,139 @@
   56%,
   100% {
     opacity: 0;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Motion polish. CSS only, progressive enhancement: browsers without a
+   feature (view transitions, @starting-style, interpolate-size,
+   scroll-driven animations) simply behave as before. All of it is off
+   with prefers-reduced-motion. Content is never hidden waiting for JS.
+------------------------------------------------------------------- */
+
+/* Growing underline for nav and footer links (hover/focus of the link or the span). */
+@layer components {
+  .link-grow {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    background-size: 0% 1px;
+    padding-bottom: 1px;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+  a:hover > .link-grow,
+  a:focus-visible > .link-grow,
+  button:hover > .link-grow,
+  summary:hover > .link-grow,
+  [aria-current="page"] > .link-grow,
+  details[open] > summary > .link-grow {
+    background-size: 100% 1px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* 1. Page-to-page cross-fade (same-origin navigations). Header stays put. */
+  @view-transition {
+    navigation: auto;
+  }
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 220ms;
+    animation-timing-function: var(--default-transition-timing-function);
+  }
+  .site-header {
+    view-transition-name: site-header;
+  }
+
+  /* 6. Underline grows from the left. */
+  .link-grow {
+    transition: background-size 260ms var(--default-transition-timing-function);
+  }
+
+  /* 2a. Services mega menu eases in (details opens → panel appears). */
+  .mega-panel {
+    transition:
+      opacity 180ms var(--default-transition-timing-function),
+      translate 220ms var(--default-transition-timing-function);
+  }
+  /* Closed state (details content stays styled while hidden in current browsers, so opening transitions). */
+  details:not([open]) > .mega-panel {
+    opacity: 0;
+    translate: 0 -6px;
+  }
+  @starting-style {
+    details[open] > .mega-panel {
+      opacity: 0;
+      translate: 0 -6px;
+    }
+  }
+
+  /* 2b. Dialogs (mobile drawer, search palette) ease in and out with their backdrop. */
+  dialog.drawer,
+  dialog.palette-dialog,
+  dialog.drawer::backdrop,
+  dialog.palette-dialog::backdrop {
+    transition:
+      opacity 200ms var(--default-transition-timing-function),
+      translate 260ms var(--default-transition-timing-function),
+      scale 200ms var(--default-transition-timing-function),
+      display 260ms allow-discrete,
+      overlay 260ms allow-discrete;
+  }
+  dialog.drawer:not([open]) {
+    translate: 100% 0;
+  }
+  dialog.palette-dialog:not([open]) {
+    opacity: 0;
+    scale: 0.97;
+  }
+  dialog.drawer:not([open])::backdrop,
+  dialog.palette-dialog:not([open])::backdrop {
+    opacity: 0;
+  }
+  @starting-style {
+    dialog.drawer[open] {
+      translate: 100% 0;
+    }
+    dialog.palette-dialog[open] {
+      opacity: 0;
+      scale: 0.97;
+    }
+    dialog.drawer[open]::backdrop,
+    dialog.palette-dialog[open]::backdrop {
+      opacity: 0;
+    }
+  }
+
+  /* 3. FAQ answers expand smoothly. */
+  :root {
+    interpolate-size: allow-keywords;
+  }
+  .faq-item::details-content {
+    block-size: 0;
+    overflow-y: clip;
+    transition:
+      block-size 300ms var(--default-transition-timing-function),
+      content-visibility 300ms allow-discrete;
+  }
+  .faq-item[open]::details-content {
+    block-size: auto;
+  }
+
+  /* 5. Header gains a soft shadow and a solid background once the page scrolls. */
+  @supports (animation-timeline: scroll()) {
+    .site-header {
+      animation: header-elevate linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0 96px;
+    }
+  }
+}
+
+@keyframes header-elevate {
+  to {
+    background-color: var(--color-white);
+    box-shadow: 0 10px 24px -18px color-mix(in oklab, var(--color-ink) 40%, transparent);
   }
 }
