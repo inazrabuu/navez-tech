@@ -240,11 +240,42 @@ function whenVisible(el, cb) {
 // HubSpot hosts per data region: na1 has no suffix ("js.hsforms.net"), others do ("js-na2.hsforms.net").
 const hsHost = (service, region) => `js${region && region !== "na1" ? `-${region}` : ""}.${service}`;
 
+// Loading state for an embed container: show the skeleton (hide the fallback text) until the
+// embed's iframe has loaded; on failure or after 15 s without an iframe, bring the fallback back.
+function embedLoading(el) {
+  const fallback = el.querySelector("[data-fallback]");
+  const skeleton = el.querySelector("[data-skeleton]");
+  fallback?.setAttribute("hidden", "");
+  skeleton?.removeAttribute("hidden");
+  el.setAttribute("aria-busy", "true");
+  let done = false;
+  const finish = (ok) => {
+    if (done) return;
+    done = true;
+    observer.disconnect();
+    clearTimeout(timer);
+    skeleton?.setAttribute("hidden", "");
+    el.removeAttribute("aria-busy");
+    if (!ok) fallback?.removeAttribute("hidden");
+  };
+  const observer = new MutationObserver(() => {
+    const frame = el.querySelector("iframe");
+    if (frame && !frame.dataset.watched) {
+      frame.dataset.watched = "1";
+      frame.addEventListener("load", () => finish(true), { once: true });
+    }
+  });
+  observer.observe(el, { childList: true, subtree: true });
+  const timer = setTimeout(() => finish(!!el.querySelector("iframe")), 15000);
+  return finish;
+}
+
 function initHubSpot() {
   // New form embed: an .hs-form-frame placeholder + the portal's embed script, which renders into it.
   document.querySelectorAll("[data-hubspot-form]").forEach((el) => {
     const { portalId, formId, region } = el.dataset;
     if (!portalId || !formId) return;
+    const finish = embedLoading(el);
     whenVisible(el, async () => {
       const frame = document.createElement("div");
       frame.className = "hs-form-frame";
@@ -252,17 +283,17 @@ function initHubSpot() {
       el.appendChild(frame);
       try {
         await loadScript(`https://${hsHost("hsforms.net", region)}/forms/embed/${portalId}.js`);
-        el.querySelector("[data-fallback]")?.setAttribute("hidden", "");
       } catch {
-        frame.remove(); // keep the fallback visible
+        frame.remove();
+        finish(false);
       }
     });
   });
   document.querySelectorAll("[data-hubspot-meetings]").forEach((el) => {
     const src = el.dataset.src;
     if (!src) return;
+    const finish = embedLoading(el);
     whenVisible(el, async () => {
-      el.querySelector("[data-fallback]")?.setAttribute("hidden", "");
       const box = document.createElement("div");
       box.className = "meetings-iframe-container";
       box.dataset.src = src;
@@ -270,7 +301,8 @@ function initHubSpot() {
       try {
         await loadScript("https://static.hsappstatic.net/MeetingsEmbed/ex/MeetingsEmbedCode.js");
       } catch {
-        el.querySelector("[data-fallback]")?.removeAttribute("hidden");
+        box.remove();
+        finish(false);
       }
     });
   });
@@ -374,6 +406,25 @@ function initCountUp() {
   els.forEach((el) => io.observe(el));
 }
 
+/* ------------------------------------------------------------------
+   Systems map cursor light: sets --mx/--my on the hero panel so a soft
+   radial light follows the pointer (CSS in main.css). Mouse devices only.
+------------------------------------------------------------------- */
+function initSysmapLight() {
+  const fig = document.querySelector("[data-sysmap]");
+  if (!fig || !matchMedia("(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)").matches) return;
+  let frame = 0;
+  fig.addEventListener("pointermove", (e) => {
+    if (frame) return;
+    frame = requestAnimationFrame(() => {
+      const r = fig.getBoundingClientRect();
+      fig.style.setProperty("--mx", `${e.clientX - r.left}px`);
+      fig.style.setProperty("--my", `${e.clientY - r.top}px`);
+      frame = 0;
+    });
+  });
+}
+
 /* ------------------------------------------------------------------ */
 window.Alpine = Alpine;
 Alpine.start();
@@ -383,3 +434,4 @@ initPalette();
 initHubSpot();
 initConsent();
 initCountUp();
+initSysmapLight();

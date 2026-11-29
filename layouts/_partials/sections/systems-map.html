@@ -15,8 +15,8 @@
   (dict "y" 192 "icon" "layers" "title" (i18n "sysmap_erp_title") "text" (i18n "sysmap_erp_text") "chips" (i18n "sysmap_erp_chips") "hi" false)
   (dict "y" 320 "icon" "bot" "title" (i18n "sysmap_ai_title") "text" (i18n "sysmap_ai_text") "chips" (i18n "sysmap_ai_chips") "hi" true)
 -}}
-<figure class="relative mx-auto w-full max-w-xl rounded-panel bg-ink p-3 sm:p-5">
-  <svg viewBox="0 0 480 460" class="h-auto w-full font-sans" role="img" aria-labelledby="sysmap-title sysmap-desc" xmlns="http://www.w3.org/2000/svg">
+<figure class="sysmap relative isolate mx-auto w-full max-w-xl overflow-hidden rounded-panel bg-ink p-3 sm:p-5" data-sysmap>
+  <svg viewBox="0 0 480 460" class="relative z-10 h-auto w-full font-sans" role="img" aria-labelledby="sysmap-title sysmap-desc" xmlns="http://www.w3.org/2000/svg">
     <title id="sysmap-title">{{ i18n "sysmap_title" }}</title>
     <desc id="sysmap-desc">{{ i18n "sysmap_desc" }}</desc>
     <defs>
@@ -28,8 +28,8 @@
 
     {{- /* Connectors between layers */}}
     <g class="stroke-brand-soft" stroke-width="1.5" fill="none" stroke-linecap="round">
-      {{- range slice 160 288 }}
-      <path class="sysmap-link" d="M150 {{ . }}v32M330 {{ . }}v32" stroke-dasharray="4 6"/>
+      {{- range $n, $ly := slice 160 288 }}
+      <path class="sysmap-link sysmap-link-{{ add $n 1 }}" d="M150 {{ $ly }}v32M330 {{ $ly }}v32" stroke-dasharray="4 6"/>
       {{- end }}
     </g>
     <g class="fill-brand-soft">
@@ -43,7 +43,7 @@
     {{- range $i, $l := $layers }}
     {{- $y := $l.y }}
     <g class="sysmap-layer sysmap-layer-{{ add $i 1 }}">
-      <rect x="56" y="{{ $y }}" width="368" height="96" rx="16" class="{{ if $l.hi }}fill-brand{{ else }}fill-white/[0.06] stroke-white/15{{ end }}" stroke-width="1"/>
+      <rect x="56" y="{{ $y }}" width="368" height="96" rx="16" class="sysmap-card {{ if $l.hi }}fill-brand{{ else }}fill-white/[0.06] stroke-white/15{{ end }}" stroke-width="1"/>
       <rect x="74" y="{{ add $y 20 }}" width="40" height="40" rx="10" class="{{ if $l.hi }}fill-white/15{{ else }}fill-brand-soft/20{{ end }}"/>
       <svg x="82" y="{{ add $y 28 }}" width="24" height="24" viewBox="0 0 24 24" fill="none" class="stroke-white" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">{{ index $icons $l.icon | safeHTML }}</svg>
       <text x="130" y="{{ add $y 36 }}" class="fill-white text-[15px] font-bold">{{ $l.title }}</text>

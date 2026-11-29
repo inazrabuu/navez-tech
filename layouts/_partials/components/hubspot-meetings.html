@@ -7,4 +7,13 @@
   <div data-fallback class="rounded-card border border-dashed border-line p-6 text-ink-soft">
     <p>{{ i18n "meetings_fallback_text" }} <a class="font-semibold text-brand hover:underline" href="mailto:{{ hugo.Data.site.email }}">{{ hugo.Data.site.email }}</a></p>
   </div>
+  {{- /* Loading skeleton: shown by main.js while the calendar loads. */}}
+  <div data-skeleton hidden class="mx-auto grid max-w-md justify-items-center gap-4 rounded-card border border-line p-6" aria-hidden="true">
+    <span class="skeleton size-14 rounded-full"></span>
+    <span class="skeleton h-4 w-56 rounded-full"></span>
+    <span class="skeleton h-3 w-32 rounded-full"></span>
+    <div class="mt-2 grid w-full grid-cols-7 gap-2">
+      {{- range seq 35 }}<span class="skeleton aspect-square rounded-control"></span>{{ end }}
+    </div>
+  </div>
 </div>

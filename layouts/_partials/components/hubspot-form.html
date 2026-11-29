@@ -13,5 +13,12 @@
     <p>{{ i18n "form_fallback_text" }} <a class="font-semibold text-brand hover:underline" href="mailto:{{ hugo.Data.site.email }}">{{ hugo.Data.site.email }}</a>.</p>
     <div class="mt-4">{{ partial "components/whatsapp-button.html" (dict "page" .page "size" "sm") }}</div>
   </div>
+  {{- /* Loading skeleton: shown by main.js while the embed loads (fallback stays for no-JS / failures). */}}
+  <div data-skeleton hidden class="grid gap-5" aria-hidden="true">
+    {{- range seq 4 }}
+    <div class="grid gap-2"><span class="skeleton h-3 w-32 rounded-full"></span><span class="skeleton h-11 w-full rounded-control"></span></div>
+    {{- end }}
+    <span class="skeleton h-11 w-44 rounded-full"></span>
+  </div>
 </div>
 <p class="mt-4 text-xs text-ink-soft">{{ i18n "form_note" }} <a class="underline hover:text-ink" href="{{ partial "functions/url.html" "/privacy/" }}">{{ i18n "nav_privacy" }}</a></p>

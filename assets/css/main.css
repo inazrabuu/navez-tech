@@ -367,3 +367,123 @@
     box-shadow: 0 10px 24px -18px color-mix(in oklab, var(--color-ink) 40%, transparent);
   }
 }
+
+/* ------------------------------------------------------------------
+   Motion polish, round 2: process accent bars, embed skeletons,
+   interactive systems map. Same rules: progressive, motion-safe,
+   nothing hidden.
+------------------------------------------------------------------- */
+
+/* Loading skeleton blocks (HubSpot form / calendar). Static grey without motion. */
+.skeleton {
+  display: block;
+  background-color: var(--color-surface);
+}
+
+/* Systems map: interactive layers and cursor light (base styles; motion below). */
+.sysmap .sysmap-layer,
+.sysmap .sysmap-link,
+.sysmap .sysmap-card,
+.sysmap .sysmap-shield {
+  transition:
+    opacity 240ms var(--default-transition-timing-function),
+    stroke 240ms var(--default-transition-timing-function),
+    stroke-width 240ms var(--default-transition-timing-function),
+    filter 240ms var(--default-transition-timing-function);
+}
+/* Dim via filter: the intro animation holds `opacity` at 1 (fill-mode forwards). */
+.sysmap:has(.sysmap-layer:hover) .sysmap-layer:not(:hover) {
+  filter: opacity(0.5);
+}
+.sysmap .sysmap-layer:hover .sysmap-card {
+  stroke: var(--color-brand-soft);
+  stroke-width: 1.5;
+  filter: brightness(1.15);
+}
+/* Connections next to the hovered layer light up. */
+.sysmap:has(.sysmap-layer-1:hover) .sysmap-link-1,
+.sysmap:has(.sysmap-layer-2:hover) .sysmap-link-1,
+.sysmap:has(.sysmap-layer-2:hover) .sysmap-link-2,
+.sysmap:has(.sysmap-layer-3:hover) .sysmap-link-2 {
+  stroke: var(--color-white);
+  stroke-width: 2;
+}
+.sysmap:has(.sysmap-shield-label:hover) .sysmap-shield {
+  stroke: var(--color-white);
+  stroke-width: 2.5;
+}
+.sysmap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    260px circle at var(--mx, 50%) var(--my, 50%),
+    color-mix(in oklab, var(--color-brand-soft) 22%, transparent),
+    transparent 70%
+  );
+  transition: opacity 300ms var(--default-transition-timing-function);
+}
+@media (hover: hover) and (pointer: fine) {
+  .sysmap:hover::before {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* 7. Process accent bars fill 01 → 04 as the steps scroll into view. */
+  @supports (animation-timeline: view()) {
+    .process-steps {
+      view-timeline-name: --process;
+    }
+    .process-bar {
+      transform-origin: left center;
+      animation: process-fill linear both;
+      animation-timeline: --process;
+    }
+    .process-steps > li:nth-child(1) .process-bar { animation-range: entry 60% cover 30%; }
+    .process-steps > li:nth-child(2) .process-bar { animation-range: cover 28% cover 38%; }
+    .process-steps > li:nth-child(3) .process-bar { animation-range: cover 36% cover 46%; }
+    .process-steps > li:nth-child(4) .process-bar { animation-range: cover 44% cover 54%; }
+  }
+
+  /* 8. Skeleton shimmer. */
+  .skeleton {
+    background-image: linear-gradient(
+      90deg,
+      transparent,
+      color-mix(in oklab, var(--color-line) 80%, transparent),
+      transparent
+    );
+    background-size: 200% 100%;
+    background-repeat: no-repeat;
+    animation: skeleton-shimmer 1.4s ease-in-out infinite;
+  }
+
+  /* 9. Connections next to the hovered layer flow faster. */
+  .sysmap:has(.sysmap-layer-1:hover) .sysmap-link-1,
+  .sysmap:has(.sysmap-layer-2:hover) .sysmap-link-1,
+  .sysmap:has(.sysmap-layer-2:hover) .sysmap-link-2,
+  .sysmap:has(.sysmap-layer-3:hover) .sysmap-link-2 {
+    animation-duration: 0.9s;
+  }
+}
+
+@keyframes process-fill {
+  from {
+    scale: 0 1;
+  }
+  to {
+    scale: 1 1;
+  }
+}
+@keyframes skeleton-shimmer {
+  from {
+    background-position: 150% 0;
+  }
+  to {
+    background-position: -50% 0;
+  }
+}
