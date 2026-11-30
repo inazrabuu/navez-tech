@@ -133,6 +133,26 @@
   .prose-navez :where(h2, h3) {
     @apply tracking-tight;
   }
+  /* Markdown task lists ("- [ ] item") render as a clean checklist: no bullet, brand-outlined box. */
+  .prose-navez li:has(> input[type="checkbox"]) {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6em;
+    list-style: none;
+    padding-inline-start: 0;
+    margin-inline-start: -1.5em;
+  }
+  .prose-navez li > input[type="checkbox"] {
+    appearance: none;
+    flex: none;
+    width: 1.05em;
+    height: 1.05em;
+    margin: 0.32em 0 0;
+    border: 2px solid var(--color-brand);
+    border-radius: 0.25em;
+    background: var(--color-white);
+    opacity: 1;
+  }
 
   .form-label {
     @apply mb-1.5 block text-sm font-semibold text-ink;
