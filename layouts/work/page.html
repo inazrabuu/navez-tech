@@ -55,7 +55,7 @@
   </section>
   {{- end }}
 
-  {{- with .Content }}<div class="prose-navez mt-16">{{ . }}</div>{{ end }}
+  {{- if .Content }}<div class="prose-navez mt-16">{{ partial "functions/content.html" . }}</div>{{ end }}
 
   {{- with .Params.stack }}
   <section class="mt-16" aria-labelledby="stack-title">

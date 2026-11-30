@@ -3,7 +3,7 @@
 {{ partial "sections/page-hero.html" (dict "page" . "ctas" .Params.show_ctas) }}
 <div class="mx-auto max-w-site px-4 py-10 sm:px-6 md:py-10 lg:px-8">
   <div class="prose-navez">
-    {{ .Content }}
+    {{ partial "functions/content.html" . }}
   </div>
   {{- if .Params.show_updated }}
   {{- if not .Lastmod.IsZero }}

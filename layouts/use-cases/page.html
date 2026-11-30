@@ -22,7 +22,7 @@
         <div class="prose-navez mt-4">{{ . | $.Page.RenderString (dict "display" "block") }}</div>
       </section>
       {{- end }}{{ end }}
-      {{- with .Content }}<div class="prose-navez">{{ . }}</div>{{ end }}
+      {{- if .Content }}<div class="prose-navez">{{ partial "functions/content.html" . }}</div>{{ end }}
     </div>
     <aside class="grid content-start gap-4" aria-label="{{ i18n "related" }}">
       {{- with $svc }}

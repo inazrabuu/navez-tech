@@ -14,7 +14,7 @@
     </div>
   </header>
   <div class="mx-auto max-w-site px-4 py-12 sm:px-6 md:py-12 lg:px-8">
-    <div class="prose-navez">{{ .Content }}</div>
+    <div class="prose-navez">{{ partial "functions/content.html" . }}</div>
     {{- if not .Lastmod.IsZero }}<p class="mt-10 text-sm text-ink-soft">{{ i18n "updated" }} <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod | time.Format ":date_long" }}</time></p>{{ end }}
     {{- with $svc }}
     <div class="mt-10 flex max-w-3xl flex-col gap-4 rounded-card border border-brand/30 bg-brand/[0.04] p-6 sm:flex-row sm:items-center sm:justify-between" data-pagefind-ignore>

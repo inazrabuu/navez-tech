@@ -1,0 +1,9 @@
+{{- /*
+  Page content with small accessibility fixes applied to Markdown output.
+  - Task-list checkboxes ("- [ ] item") are visual only: hidden from assistive tech and
+    taken out of the tab order (the list text is still read), so they need no label.
+  Context: Page. Returns template.HTML.
+*/ -}}
+{{- $c := string .Content -}}
+{{- $c = replaceRE `<input([^>]*type="checkbox")` `<input aria-hidden="true" tabindex="-1"$1` $c -}}
+{{- return ($c | safeHTML) -}}
