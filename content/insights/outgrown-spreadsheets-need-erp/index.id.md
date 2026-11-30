@@ -77,7 +77,7 @@ Buat daftar pendek dua atau tiga platform yang sesuai dengan ukuran, industri, d
 
 Terakhir, lakukan go-live secara bertahap. Mulai dari penjualan dan persediaan, lalu tambahkan pembelian dan akuntansi, agar bisnis tetap berjalan selama tim belajar.
 
-{{< cta title="Belum yakin apakah perusahaan Anda siap untuk ERP?" text="Jadwalkan panggilan 30 menit. Kami akan melihat cara kerja Anda saat ini dan jujur memberi tahu apakah ERP adalah langkah berikutnya yang tepat." >}}
+{{< cta title="Belum yakin apakah perusahaan Anda siap untuk ERP?" text="Jadwalkan sesi 30 menit. Kami akan melihat cara kerja Anda saat ini dan jujur memberi tahu apakah ERP adalah langkah berikutnya yang tepat." >}}
 
 ## Apa versi singkatnya?
 

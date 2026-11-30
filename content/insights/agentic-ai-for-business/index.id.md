@@ -207,4 +207,4 @@ Bagi banyak perusahaan yang sedang bertumbuh, urutan terbaik adalah membenahi fo
 
 Agentic AI mengubah AI dari alat penjawab pertanyaan menjadi rekan kerja yang menyelesaikan pekerjaan berulang di dalam sistem Anda. Otomatisasi bisnis dengan AI sebaiknya dimulai dari satu tugas yang bervolume tinggi dan berbasis aturan: hubungkan ke data live, biarkan seseorang tetap memegang kendali atas langkah berisiko, dan ukur hasilnya terhadap kondisi awal hari ini. Kembangkan hanya ketika angkanya membuktikan bahwa cara ini berhasil.
 
-{{< cta title="Punya tugas yang ingin diserahkan ke AI agent?" text="Jadwalkan panggilan 30 menit. Kami akan melihat tugas tersebut bersama Anda dan memberi tahu dengan jujur apakah AI agent adalah alat yang tepat, serta apa saja yang dibutuhkan untuk proof of value." >}}
+{{< cta title="Punya tugas yang ingin diserahkan ke AI agent?" text="Jadwalkan sesi 30 menit. Kami akan melihat tugas tersebut bersama Anda dan memberi tahu dengan jujur apakah AI agent adalah alat yang tepat, serta apa saja yang dibutuhkan untuk proof of value." >}}
