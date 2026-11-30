@@ -83,7 +83,7 @@ Jalur yang masuk akal menjaga komitmen awal tetap kecil:
 
 Sebagian besar usaha ada di integrasi dengan sistem yang sudah Anda miliki, pengaman, dan pengujian, bukan di model AI-nya. Itu juga alasan AI agent bekerja paling baik ketika data dasarnya rapi: AI agent tidak bisa memberi jawaban stok yang andal jika angka stok di ERP salah.
 
-{{< cta title="Punya tugas yang ingin diserahkan ke AI agent?" text="Ceritakan kepada kami dalam panggilan 30 menit. Kami akan jujur memberi tahu apakah AI agent adalah alat yang tepat." >}}
+{{< cta title="Punya tugas yang ingin diserahkan ke AI agent?" text="Ceritakan kepada kami dalam sesi 30 menit. Kami akan jujur memberi tahu apakah AI agent adalah alat yang tepat." >}}
 
 ## Apa versi singkatnya?
 

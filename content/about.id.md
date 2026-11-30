@@ -15,7 +15,7 @@ navez.tech adalah satu tim yang menangani keempatnya. Kami merancang website yan
 
 ## Cara kerja kami
 
-- **Orang senior yang mengerjakan.** Orang yang Anda temui di panggilan pertama adalah orang yang membangun dan menjalankan proyek Anda.
+- **Orang senior yang mengerjakan.** Orang yang Anda temui di sesi pertama adalah orang yang membangun dan menjalankan proyek Anda.
 - **Bertahap, dengan harga di awal.** Setiap fase memiliki lingkup dan harga tetap dalam rupiah, sehingga Anda selalu tahu apa yang Anda bayar.
 - **Semuanya milik Anda.** Domain, akun, kode, dan data didaftarkan atas nama perusahaan Anda.
 - **Keamanan sejak awal.** Kontrol akses, backup, dan monitoring adalah bagian dari setiap proyek, bukan biaya tambahan.

@@ -22,7 +22,7 @@ faq:
   - q: Apakah kami harus memakai keempat layanan?
     a: Tidak. Banyak klien mulai dari satu layanan, misalnya website baru atau implementasi ERP. Karena kami menangani keempatnya, langkah berikutnya tersambung dengan yang pertama, tanpa harus mulai dari nol.
   - q: Bagaimana cara Anda menentukan harga proyek?
-    a: Setiap fase memiliki lingkup dan harga tetap dalam rupiah, yang disepakati sebelum pekerjaan dimulai. Dukungan berkelanjutan memakai retainer bulanan. Kami akan memberi kisaran harga pada panggilan pertama.
+    a: Setiap fase memiliki lingkup dan harga tetap dalam rupiah, yang disepakati sebelum pekerjaan dimulai. Dukungan berkelanjutan memakai retainer bulanan. Kami akan memberi kisaran harga pada sesi pertama.
   - q: Seberapa cepat Anda bisa mulai?
     a: Tahap discovery biasanya dimulai dalam satu atau dua minggu setelah lingkup disepakati.
   - q: Apakah Anda melayani perusahaan di luar Jakarta?

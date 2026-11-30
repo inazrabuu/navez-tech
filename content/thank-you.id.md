@@ -12,5 +12,5 @@ steps:
   - title: Kami membalas dalam satu hari kerja
     text: Lewat email atau WhatsApp, dengan pertanyaan lanjutan atau usulan waktu untuk berdiskusi.
   - title: Kami sepakati langkah pertama
-    text: Panggilan singkat untuk menentukan lingkup fase pertama dan memberi kisaran anggaran dalam rupiah.
+    text: Sesi singkat untuk menentukan lingkup fase pertama dan memberi kisaran anggaran dalam rupiah.
 ---
