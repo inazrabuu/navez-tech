@@ -50,6 +50,8 @@ Three parts make this work:
 2. **Tools and data access** that you define: which systems the agent can read, which records it can create or change, and which channels it can use.
 3. **Guardrails**: rules for what the agent may decide on its own, when it must ask for approval, and when it must hand over to a person.
 
+![Diagram: work comes in as invoices, WhatsApp messages and emails. The AI agent reads, decides, acts and checks, reading and updating the ERP, CRM, email and WhatsApp, while payments wait for a person to approve. Every step is logged.](how-ai-agents-get-work-done.svg)
+
 The difference from traditional automation is flexibility. A classic workflow breaks when an invoice arrives in a new layout or a customer phrases a question differently. An agent can handle that variation, as long as the rules for what it may *do* stay strict. For the vocabulary, see our glossary entries on [agentic AI](/insights/glossary/agentic-ai/) and [retrieval-augmented generation (RAG)](/insights/glossary/rag/), the technique agents use to answer from your own documents.
 
 ## How is agentic AI different from chatbots and RPA?
@@ -122,6 +124,8 @@ An agent can still help here by gathering the information, drafting the recommen
 ## How do you implement agentic AI in your business?
 
 **Implement agentic AI one use case at a time: choose a task, connect the data, set the guardrails, prove the value on real work, then scale.** This is the six-step process we follow.
+
+![Six steps to your first AI agent: pick one use case, map data and systems, set the limits, build a proof of value, measure then decide, scale and monitor, then repeat with the next use case.](six-steps-to-implement-ai-agents.svg)
 
 1. **Pick one use case.** Choose a task that is repetitive, high-volume and easy to check. Write down today's baseline: how long it takes, how often it goes wrong and what it costs.
 2. **Map the data and systems.** List what the agent needs to read and write: ERP, CRM, inbox, shared drives, WhatsApp. Check access, data quality and who owns each system.

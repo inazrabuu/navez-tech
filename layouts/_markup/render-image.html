@@ -1,8 +1,22 @@
-{{- /* Markdown images: page-bundle images are processed (WebP, srcset, width/height, lazy). */ -}}
+{{- /* Markdown images: page-bundle images are processed (WebP, srcset, width/height, lazy); local SVGs are inlined. */ -}}
 {{- $u := urls.Parse .Destination -}}
 {{- $img := false -}}
 {{- if not $u.IsAbs }}{{ $img = or (.Page.Resources.Get $u.Path) (resources.Get (strings.TrimPrefix "/" $u.Path)) }}{{ end -}}
-{{- if and $img (ne $img.MediaType.SubType "svg") -}}
+{{- if and $img (eq $img.MediaType.SubType "svg") -}}
+{{- /* Local SVG diagrams are inlined so their text uses the site font (Plus Jakarta Sans) and stays crisp.
+     Metadata is stripped and every id is prefixed per file, so two diagrams on one page can't clash. */ -}}
+{{- $pre := printf "svg%s-" (substr (md5 $img.RelPermalink) 0 6) -}}
+{{- $c := $img.Content -}}
+{{- $c = replaceRE `(?s)<\?xml.*?\?>` "" $c -}}
+{{- $c = replaceRE `(?s)<metadata.*?</metadata>` "" $c -}}
+{{- $c = replaceRE `\sxmlns:c2pa="[^"]*"` "" $c -}}
+{{- $c = replaceRE `\sid="([^"]+)"` (printf ` id="%s$1"` $pre) $c -}}
+{{- $c = replaceRE `url\(#([^)]+)\)` (printf `url(#%s$1)` $pre) $c -}}
+{{- $c = replaceRE `href="#([^"]+)"` (printf `href="#%s$1"` $pre) $c -}}
+{{- $c = replaceRE `<svg\s` (printf `<svg role="img" aria-label="%s" class="block h-auto w-full min-w-[46rem] md:min-w-0" ` (.PlainText | htmlEscape)) $c 1 -}}
+{{- /* On small screens the diagram keeps a readable width and scrolls sideways inside its frame. */ -}}
+<figure class="not-prose my-8 overflow-x-auto rounded-card border border-line" tabindex="0">{{ $c | safeHTML }}</figure>
+{{- else if $img -}}
 {{ partial "components/image.html" (dict "image" $img "alt" .PlainText "sizes" "(min-width: 768px) 720px, 100vw" "widths" (slice 480 720 1080 1440) "class" "rounded-card") }}
 {{- else -}}
 <img src="{{ .Destination | safeURL }}" alt="{{ .PlainText }}" loading="lazy" decoding="async">

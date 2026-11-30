@@ -50,6 +50,8 @@ Ada tiga bagian yang membuatnya bekerja:
 2. **Tools dan akses data** yang Anda tentukan: sistem mana yang boleh dibaca agent, data mana yang boleh dibuat atau diubah, dan kanal mana yang boleh dipakai.
 3. **Pengaman (guardrail)**: aturan tentang apa yang boleh diputuskan agent sendiri, kapan ia harus meminta persetujuan, dan kapan ia harus menyerahkan kasus ke orang.
 
+![Diagram: pekerjaan masuk lewat invoice, pesan WhatsApp, dan email. AI agent membaca, memutuskan, bertindak, dan memeriksa, lalu membaca dan memperbarui ERP, CRM, email, dan WhatsApp, sedangkan pembayaran menunggu persetujuan orang. Setiap langkah tercatat.](how-ai-agents-get-work-done.svg)
+
 Bedanya dengan otomasi tradisional adalah fleksibilitas. Workflow klasik akan rusak ketika invoice datang dengan format baru atau pelanggan menanyakan sesuatu dengan kalimat yang berbeda. AI agent bisa menangani variasi itu, selama aturan tentang apa yang boleh ia *lakukan* tetap ketat. Untuk istilah-istilahnya, lihat entri glosarium kami tentang [agentic AI](/id/artikel/glosarium/agentic-ai/) dan [retrieval-augmented generation (RAG)](/id/artikel/glosarium/rag/), teknik yang dipakai AI agent untuk menjawab dari dokumen milik Anda sendiri.
 
 ## Apa bedanya agentic AI dengan chatbot dan RPA?
@@ -122,6 +124,8 @@ AI agent tetap bisa membantu di sini dengan mengumpulkan informasi, menyusun dra
 ## Bagaimana cara menerapkan AI agent di perusahaan Anda?
 
 **Terapkan agentic AI satu use case demi satu use case: pilih tugasnya, hubungkan datanya, tetapkan pengamannya, buktikan nilainya pada pekerjaan nyata, lalu kembangkan.** Inilah enam langkah yang kami jalankan.
+
+![Enam langkah menuju AI agent pertama: pilih satu use case, petakan data dan sistem, tentukan batasan, buat proof of value, ukur lalu putuskan, terapkan dan pantau, lalu ulangi untuk use case berikutnya.](six-steps-to-implement-ai-agents.svg)
 
 1. **Pilih satu use case.** Pilih tugas yang berulang, bervolume tinggi, dan mudah diperiksa. Catat kondisi awalnya hari ini: berapa lama waktu pengerjaannya, seberapa sering terjadi kesalahan, dan berapa biayanya.
 2. **Petakan data dan sistemnya.** Daftar apa saja yang perlu dibaca dan ditulis oleh AI agent: ERP, CRM, inbox, shared drive, WhatsApp. Periksa akses, kualitas data, dan siapa pemilik setiap sistem.

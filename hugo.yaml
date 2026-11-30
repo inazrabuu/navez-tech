@@ -101,6 +101,7 @@ markup:
     parser:
       attribute:
         block: true
+      wrapStandAloneImageWithinParagraph: false
   tableOfContents:
     startLevel: 2
     endLevel: 3
