@@ -44,6 +44,8 @@ Belum yakin perusahaan Anda butuh ERP? Mulailah dari [cara mengetahui apakah per
 
 **Implementasi ERP adalah proyek menyiapkan sistem enterprise resource planning untuk perusahaan Anda dan memindahkan proses, data, serta orang-orangnya ke sistem itu.** ERP menyimpan penjualan, pembelian, inventory, dan keuangan dalam [satu database bersama](/id/artikel/glosarium/erp/), sehingga pesanan yang dikonfirmasi otomatis memperbarui stok, pembelian, dan akuntansi.
 
+![Dari sistem tambal sulam ke satu sistem: sebelumnya, angka stok di dua spreadsheet berbeda (120 dan 96), pertanyaan masuk ke grup WhatsApp, invoice diketik dua kali, dan tutup buku butuh 10 hari. Sesudahnya, satu pesanan yang dikonfirmasi di ERP langsung memperbarui penjualan, inventory, pembelian, dan keuangan, terhubung ke website, marketplace, bank, dan aplikasi sales, dan tutup buku cukup 3 hari.](erp-patchwork-to-one-system.svg)
+
 Implementasi mencakup jauh lebih banyak daripada memasang software:
 
 1. **Memahami cara bisnis Anda benar-benar berjalan** saat ini, termasuk solusi darurat yang tidak pernah ditulis siapa pun.
@@ -55,6 +57,8 @@ Implementasi mencakup jauh lebih banyak daripada memasang software:
 ## Apa saja tahapan implementasi ERP?
 
 **Implementasi ERP yang dikelola dengan baik melewati delapan tahapan, dari pemetaan proses sampai optimasi setelah go-live, dengan checkpoint yang jelas di akhir setiap tahap.**
+
+![Delapan tahapan implementasi ERP: 1 discovery dan pemetaan proses, 2 pemilihan platform, 3 desain solusi, 4 konfigurasi dan integrasi, 5 migrasi data, 6 pengujian, 7 pelatihan dan go-live, 8 hypercare dan optimasi, dengan checkpoint di setiap tahap. Tahap 1, 5, dan 8 paling sering terburu-buru.](erp-phases.svg)
 
 1. **Discovery dan pemetaan proses.** Dokumentasikan bagaimana alur pesanan, pembelian, inventory, produksi, dan keuangan berjalan saat ini. Identifikasi masalah yang harus diselesaikan ERP dan laporan yang dibutuhkan manajemen.
 2. **Pemilihan platform.** Bandingkan dua atau tiga platform terhadap proses yang sudah dipetakan, anggaran, dan ketersediaan dukungan lokal. Catat untung-ruginya.

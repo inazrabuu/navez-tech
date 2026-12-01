@@ -44,6 +44,8 @@ Not sure you need an ERP yet? Start with [how to tell if your company has outgro
 
 **ERP implementation is the project of setting up an enterprise resource planning system for your company and moving your processes, data and people onto it.** An ERP keeps sales, purchasing, inventory and finance in [one shared database](/insights/glossary/erp/), so a confirmed order updates stock, purchasing and accounting automatically.
 
+![From patchwork to one system: before, stock numbers in two spreadsheets disagree (120 vs 96), questions go to a WhatsApp group and invoices are typed twice, and month-end takes 10 days. After, one confirmed order in the ERP updates sales, inventory, purchasing and finance, connected to the website, marketplaces, banks and field apps, and month-end takes 3 days.](erp-patchwork-to-one-system.svg)
+
 Implementation covers much more than installing software:
 
 1. **Understanding how your business actually works** today, including the workarounds nobody writes down.
@@ -55,6 +57,8 @@ Implementation covers much more than installing software:
 ## What are the phases of an ERP implementation?
 
 **A well-run ERP implementation moves through eight phases, from process mapping to post-go-live optimisation, with a clear checkpoint at the end of each.**
+
+![The eight phases of an ERP implementation: 1 discovery and process mapping, 2 platform selection, 3 solution design, 4 configuration and integration, 5 data migration, 6 testing, 7 training and go-live, 8 hypercare and optimisation, with a checkpoint after each. Phases 1, 5 and 8 are the most often rushed.](erp-phases.svg)
 
 1. **Discovery and process mapping.** Document how orders, purchasing, inventory, production and finance flow today. Identify the problems the ERP must solve and the reports management needs.
 2. **Platform selection.** Compare two or three platforms against your mapped processes, budget and the availability of local support. Write down the trade-offs.
