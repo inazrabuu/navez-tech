@@ -73,7 +73,7 @@ Sebelum berbicara dengan vendor ERP mana pun, minta setiap tim mendaftar file ya
 
 ## Bagaimana memilih sistem yang tepat?
 
-Buat daftar pendek dua atau tiga platform yang sesuai dengan ukuran, industri, dan anggaran Anda, lalu bandingkan berdasarkan seberapa baik platform itu menangani proses *Anda* yang sudah dipetakan, bukan berdasarkan daftar fitur. Cek ketersediaan tim implementasi dan dukungan lokal, cara sistem menangani ketentuan pajak Indonesia, dan apakah sistem bisa diintegrasikan dengan website, marketplace, bank, serta tools lain yang Anda pakai.
+Buat shortlist dua atau tiga platform yang sesuai dengan ukuran, industri, dan anggaran Anda, lalu bandingkan berdasarkan seberapa baik platform itu menangani proses *Anda* yang sudah dipetakan, bukan berdasarkan daftar fitur. Cek ketersediaan tim implementasi dan dukungan lokal, cara sistem menangani ketentuan pajak Indonesia, dan apakah sistem bisa diintegrasikan dengan website, marketplace, bank, serta tools lain yang Anda pakai.
 
 Terakhir, lakukan go-live secara bertahap. Mulai dari penjualan dan persediaan, lalu tambahkan pembelian dan akuntansi, agar bisnis tetap berjalan selama tim belajar.
 

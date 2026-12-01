@@ -107,7 +107,7 @@ Kami mengimplementasikan Odoo, Accurate, dan Jurnal, dan merekomendasikan yang p
 
 **Pilih partner yang memetakan proses Anda sebelum merekomendasikan software, sudah pernah menangani perusahaan serupa, dan tetap mendampingi Anda sampai tutup buku akhir bulan pertama.** Partner sama pentingnya dengan platform, baik Anda mencari konsultan ERP secara umum maupun partner implementasi Odoo secara khusus.
 
-Tanyakan ke setiap partner yang masuk daftar pendek Anda:
+Tanyakan ke setiap partner yang masuk shortlist Anda:
 
 - [ ] Apakah Anda akan memetakan proses kami sebelum merekomendasikan platform?
 - [ ] Apakah rekomendasi Anda independen dari margin reseller?
