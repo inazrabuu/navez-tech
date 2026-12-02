@@ -78,6 +78,8 @@ Provider yang baik membantu Anda menentukan mana yang dibutuhkan sekarang dan ma
 
 **Mulailah dari kontrol yang menghentikan serangan paling umum, lalu tambahkan pengujian, monitoring, dan respons.** Urutan ini cocok untuk sebagian besar perusahaan menengah:
 
+![Benahi dasarnya sebelum membeli tools canggih: sembilan prioritas keamanan yang dibangun dari fondasi. Mulai dari 1 identitas dan MFA, 2 backup yang sudah diuji, 3 patching dan hardening, 4 keamanan email, lalu 5 kenali aset dan data, 6 uji sistem yang terhubung ke internet, 7 monitoring dan logging, 8 incident response plan, dan 9 security awareness. Kesalahan yang umum adalah membeli tools monitoring saat MFA belum aktif.](security-basics-first.svg)
+
 1. **Identitas dan MFA.** Aktifkan multi-factor authentication (MFA) untuk email, cloud, VPN, dan akun admin. Hapus akun milik orang yang sudah keluar.
 2. **Backup yang teruji.** Lindungi backup dari ransomware (offline atau immutable) dan uji proses restore-nya.
 3. **Patching dan hardening.** Selalu perbarui sistem operasi, aplikasi, dan plugin, dan perbaiki pengaturan bawaan yang berisiko.
@@ -202,6 +204,8 @@ Cara paling andal untuk menyusun anggaran adalah assessment dengan cakupan tetap
 ## Apa yang terjadi ketika ada insiden keamanan?
 
 **Dengan rencana, insiden menjadi minggu yang melelahkan. Tanpa rencana, insiden menjadi krisis.** Incident response yang baik mengikuti langkah-langkah yang jelas:
+
+![Saat insiden terjadi: enam langkah dengan contoh phishing. 1 deteksi dan laporkan alert login, 2 batasi dengan mengganti password dan mengeluarkan semua sesi login, 3 selidiki log mailbox, 4 pulihkan dengan membersihkan mailbox dan memperingatkan kontak, 5 beri tahu sesuai UU PDP jika data pribadi terekspos, 6 ambil pelajaran dengan mengaktifkan MFA dan pelatihan ulang soal phishing.](incident-response-steps.svg)
 
 1. **Deteksi dan laporkan.** Seseorang menyadari ada yang tidak beres dan tahu harus melapor ke siapa.
 2. **Batasi.** Isolasi akun atau sistem yang terdampak supaya kerusakan tidak menyebar.

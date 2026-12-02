@@ -78,6 +78,8 @@ A good provider helps you decide which of these you need now and which can wait.
 
 **Start with the controls that stop the most common attacks, then add testing, monitoring and response.** This order works for most mid-sized companies:
 
+![Fix the basics before buying advanced tools: nine security priorities built from the foundation up. Start with 1 identity and MFA, 2 tested backups, 3 patching and hardening, 4 email security, then 5 know your assets and data, 6 test what faces the internet, 7 monitoring and logging, 8 an incident response plan and 9 security awareness. The common mistake is buying monitoring tools while MFA is still off.](security-basics-first.svg)
+
 1. **Identity and MFA.** Turn on multi-factor authentication for email, cloud, VPN and admin accounts. Remove accounts of people who have left.
 2. **Tested backups.** Keep backups protected from ransomware (offline or immutable) and test restoring them.
 3. **Patching and hardening.** Keep operating systems, applications and plugins updated, and fix risky default settings.
@@ -202,6 +204,8 @@ The most reliable way to budget is a fixed-scope assessment first. It ends with 
 ## What happens when there is a security incident?
 
 **With a plan, an incident becomes a stressful week. Without one, it becomes a crisis.** A good incident response follows clear steps:
+
+![When an incident hits: six steps, shown with a phishing example. 1 detect and report a login alert, 2 contain by resetting the password and signing out every session, 3 investigate the mailbox logs, 4 recover by cleaning the mailbox and warning contacts, 5 notify under UU PDP if personal data was exposed, 6 learn by turning on MFA and running a phishing refresher.](incident-response-steps.svg)
 
 1. **Detect and report.** Someone notices something wrong and knows who to tell.
 2. **Contain.** Isolate affected accounts or systems to stop the damage spreading.
