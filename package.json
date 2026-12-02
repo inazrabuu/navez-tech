@@ -3,7 +3,7 @@
   "private": true,
   "description": "navez.tech marketing website (Hugo + Tailwind CSS v4)",
   "scripts": {
-    "dev": "hugo server -D --renderToMemory",
+    "dev": "hugo server -D -F --renderToMemory",
     "build": "hugo --gc --minify --cleanDestinationDir && npx pagefind --site public",
     "check": "npm run build && htmltest"
   },

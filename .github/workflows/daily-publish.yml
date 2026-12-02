@@ -1,0 +1,27 @@
+# Daily rebuild so future-dated content goes live on its date (Hugo skips
+# articles dated in the future, so a rebuild on the day publishes them).
+# Triggers the Cloudflare Pages deploy hook stored as an environment secret.
+name: Daily publish
+
+on:
+  schedule:
+    - cron: "0 23 * * *" # 23:00 UTC = 06:00 WIB (GitHub may start scheduled runs a few minutes late)
+  workflow_dispatch: # "Run workflow" button in the Actions tab, for an on-demand rebuild
+
+permissions: {}
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    environment: prod # CF_DEPLOY_HOOK is an environment secret of "prod"
+    timeout-minutes: 5
+    steps:
+      - name: Trigger Cloudflare Pages rebuild
+        env:
+          HOOK: ${{ secrets.CF_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "::error::CF_DEPLOY_HOOK is not available to this job (check the prod environment secret)"
+            exit 1
+          fi
+          curl --fail --silent --show-error -X POST "$HOOK" -o /dev/null -w "Deploy hook responded: HTTP %{http_code}\n"

@@ -36,12 +36,14 @@ Rules:
 
 ```bash
 npm install                     # tailwindcss, @tailwindcss/cli, @tailwindcss/typography, alpinejs, pagefind
-npm run dev                     # hugo server -D --renderToMemory → http://localhost:1313 (CMS at /admin/); never writes public/
+npm run dev                     # hugo server -D -F --renderToMemory → http://localhost:1313 (CMS at /admin/); shows drafts + future-dated posts; never writes public/
 npm run build                   # hugo --gc --minify && npx pagefind --site public
 npm run check                   # build + htmltest (broken links) — run before calling any task done
 ```
 
 Cloudflare Pages build settings: build command `npm run build`, output `public`, env `HUGO_VERSION=0.170.0`, `NODE_VERSION=22`. Every push to `main` deploys (and every CMS save is a commit to `main`).
+
+**Scheduled publishing:** content dated in the future is skipped by production builds. `.github/workflows/daily-publish.yml` calls the Cloudflare Pages deploy hook (GitHub environment `prod`, secret `CF_DEPLOY_HOOK`) every day at 06:00 WIB, so an article with `date: <plan date>` goes live that morning. Use a future `date` for finished, scheduled articles and `draft: true` only for unfinished ones. Manual rebuild: Actions → Daily publish → Run workflow.
 
 Progress log, decisions and next steps: `docs/progress.md` (keep it updated when something significant changes).
 
