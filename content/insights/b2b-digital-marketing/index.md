@@ -65,6 +65,8 @@ B2B differs from consumer marketing in ways that change what works:
 | Follow up | Reply fast and qualify | CRM, email, WhatsApp, AI-assisted follow-up | Time to first reply, enquiry-to-meeting rate |
 | Close | Turn meetings into projects | Proposals, references, proof | Win rate, pipeline value |
 
+![Where B2B pipelines leak: buyers flow through five stages (attract, engage, convert, follow up, close) toward won projects. Most leaks happen at the website, a brochure site with no answers, proof or easy way to start, and at the follow-up, where enquiries sit in a shared inbox with no owner. More ad spend only pours more buyers in at the start. A construction company fixed both leaks: 2.5× qualified enquiries, under 5 minutes to the first reply, and 38% of site surveys booked online.](b2b-pipeline-leaks.svg)
+
 When results disappoint, look stage by stage. More traffic won't help if the convert or follow-up stage is leaking.
 
 ## Why do most B2B websites fail to generate leads?
@@ -78,6 +80,8 @@ When results disappoint, look stage by stage. More traffic won't help if the con
 - WhatsApp, which many Indonesian buyers prefer, is missing or buried
 - The site is slow on mobile, where many decision makers first visit
 - Enquiries go to a shared inbox with no owner and no follow-up
+
+![A brochure site vs. a site that converts. The brochure site says what the company is, uses a stock photo instead of proof, lists services without outcomes and offers only a generic form. The converting site says who it is for and the outcome, shows client logos and a case study result, answers questions about process, timing and price, and offers several ways to start, including booking a call and WhatsApp.](b2b-website-brochure-vs-converting.svg)
 
 Fixing these usually produces more qualified enquiries than increasing ad spend. See the [B2B website leads use case](/use-cases/b2b-website-leads/) for how we approach it.
 

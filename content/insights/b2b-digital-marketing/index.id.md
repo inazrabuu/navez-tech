@@ -65,6 +65,8 @@ B2B berbeda dari marketing ke konsumen, dan perbedaannya mengubah apa yang berha
 | Follow-up | Membalas dengan cepat dan mengualifikasi | CRM, email, WhatsApp, follow-up dibantu AI | Waktu sampai balasan pertama, rasio prospek menjadi pertemuan |
 | Closing | Mengubah pertemuan menjadi proyek | Proposal, referensi, bukti | Win rate, nilai pipeline |
 
+![Di mana pipeline B2B bocor: pembeli mengalir melewati lima tahap (menarik, membangun minat, mengonversi, follow-up, closing) menuju proyek yang dimenangkan. Kebocoran terbesar terjadi di website, yaitu website brosur tanpa jawaban, bukti, atau cara mudah untuk memulai, dan di follow-up, saat prospek menumpuk di inbox bersama tanpa penanggung jawab. Menambah anggaran iklan hanya menambah pembeli di awal. Sebuah perusahaan konstruksi menambal kedua kebocoran itu: prospek berkualitas naik 2.5×, balasan pertama kurang dari 5 menit, dan 38% survei lokasi dipesan online.](b2b-pipeline-leaks.svg)
+
 Ketika hasilnya mengecewakan, periksa tahap demi tahap. Menambah trafik tidak akan membantu kalau tahap mengonversi atau follow-up masih bocor.
 
 ## Kenapa kebanyakan website B2B gagal menghasilkan lead?
@@ -78,6 +80,8 @@ Ketika hasilnya mengecewakan, periksa tahap demi tahap. Menambah trafik tidak ak
 - WhatsApp, yang lebih disukai banyak pembeli Indonesia, tidak ada atau tersembunyi
 - Website lambat di ponsel, padahal banyak pengambil keputusan pertama kali berkunjung dari sana
 - Permintaan masuk ke inbox bersama tanpa penanggung jawab dan tanpa follow-up
+
+![Website brosur vs. website yang menghasilkan prospek. Website brosur hanya menjelaskan siapa perusahaannya, memakai foto stok alih-alih bukti, menampilkan layanan tanpa hasil, dan hanya menyediakan formulir umum. Website yang menghasilkan prospek menjelaskan untuk siapa dan hasil apa yang didapat, menampilkan logo klien dan hasil case study, menjawab pertanyaan soal proses, waktu, dan harga, serta menawarkan beberapa cara untuk memulai, termasuk jadwalkan sesi dan WhatsApp.](b2b-website-brochure-vs-converting.svg)
 
 Memperbaiki hal-hal ini biasanya menghasilkan lebih banyak prospek berkualitas daripada menaikkan anggaran iklan. Lihat [solusi website B2B penghasil prospek](/id/solusi/website-b2b-penghasil-prospek/) untuk pendekatan kami.
 

@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#55647D"/></marker>
+<marker id="aht" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#13897C"/></marker>
+<marker id="aha" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C97D10"/></marker>
+</defs>
+<rect width="1600" height="900" fill="#EEF2F6"/>
+<text x="80" y="100" font-family="'Plus Jakarta Sans', sans-serif" font-size="46" font-weight="800" fill="#0A1630" text-anchor="start" >Where B2B pipelines leak</text>
+<text x="80" y="142" font-family="'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="400" fill="#55647D" text-anchor="start" >Most leaks are at the website and the follow-up, not at the ads.</text>
+<text x="94" y="206" font-family="'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="800" fill="#0A1630" text-anchor="start" >Attract</text>
+<text x="94" y="234" font-family="'Plus Jakarta Sans', sans-serif" font-size="15.5" font-weight="400" fill="#55647D" text-anchor="start" >Reach buyers who have the</text>
+<text x="94" y="255" font-family="'Plus Jakarta Sans', sans-serif" font-size="15.5" font-weight="400" fill="#55647D" text-anchor="start" >problem you solve</text>
+<text x="94" y="300" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="700" fill="#13897C" text-anchor="start" >Watch: Qualified visitors</text>
+<text x="358" y="206" font-family="'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="800" fill="#0A1630" text-anchor="start" >Engage</text>
+<text x="358" y="234" font-family="'Plus Jakarta Sans', sans-serif" font-size="15.5" font-weight="400" fill="#55647D" text-anchor="start" >Show you understand it and</text>
+<text x="358" y="255" font-family="'Plus Jakarta Sans', sans-serif" font-size="15.5" font-weight="400" fill="#55647D" text-anchor="start" >can solve it</text>
+<text x="358" y="300" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="700" fill="#13897C" text-anchor="start" >Watch: Return visits</text>
+<text x="622" y="206" font-family="'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="800" fill="#C97D10" text-anchor="start" >Convert</text>
+<text x="622" y="234" font-family="'Plus Jakarta Sans', sans-serif" font-size="15.5" font-weight="400" fill="#55647D" text-anchor="start" >Make the next step easy</text>
+<text x="622" y="300" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="700" fill="#13897C" text-anchor="start" >Watch: Enquiry rate</text>
+<text x="886" y="206" font-family="'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="800" fill="#C97D10" text-anchor="start" >Follow up</text>
+<text x="886" y="234" font-family="'Plus Jakarta Sans', sans-serif" font-size="15.5" font-weight="400" fill="#55647D" text-anchor="start" >Reply fast and qualify</text>
+<text x="886" y="300" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="700" fill="#13897C" text-anchor="start" >Watch: Time to first reply</text>
+<text x="1150" y="206" font-family="'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="800" fill="#0A1630" text-anchor="start" >Close</text>
+<text x="1150" y="234" font-family="'Plus Jakarta Sans', sans-serif" font-size="15.5" font-weight="400" fill="#55647D" text-anchor="start" >Turn meetings into projects</text>
+<text x="1150" y="300" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="700" fill="#13897C" text-anchor="start" >Watch: Win rate</text>
+<rect x="80" y="338" width="1320" height="66" rx="12" fill="#0A1630"/>
+<rect x="337" y="330" width="14" height="82" rx="4" fill="#24365E"/>
+<rect x="601" y="330" width="14" height="82" rx="4" fill="#24365E"/>
+<rect x="865" y="330" width="14" height="82" rx="4" fill="#24365E"/>
+<rect x="1129" y="330" width="14" height="82" rx="4" fill="#24365E"/>
+<circle cx="152.9" cy="355.9" r="5" fill="#7FD1C4"/>
+<circle cx="188.7" cy="357.9" r="5" fill="#7FD1C4"/>
+<circle cx="114.9" cy="367.3" r="5" fill="#7FD1C4"/>
+<circle cx="305.6" cy="382.4" r="5" fill="#7FD1C4"/>
+<circle cx="271.4" cy="360.4" r="5" fill="#7FD1C4"/>
+<circle cx="220.2" cy="362.5" r="5" fill="#7FD1C4"/>
+<circle cx="138.7" cy="356.0" r="5" fill="#7FD1C4"/>
+<circle cx="148.0" cy="387.2" r="5" fill="#7FD1C4"/>
+<circle cx="285.7" cy="382.7" r="5" fill="#7FD1C4"/>
+<circle cx="279.3" cy="359.4" r="5" fill="#7FD1C4"/>
+<circle cx="169.4" cy="375.8" r="5" fill="#7FD1C4"/>
+<circle cx="263.9" cy="384.5" r="5" fill="#7FD1C4"/>
+<circle cx="297.1" cy="355.3" r="5" fill="#7FD1C4"/>
+<circle cx="235.7" cy="377.5" r="5" fill="#7FD1C4"/>
+<circle cx="213.3" cy="358.8" r="5" fill="#7FD1C4"/>
+<circle cx="206.1" cy="355.4" r="5" fill="#7FD1C4"/>
+<circle cx="573.3" cy="384.9" r="5" fill="#7FD1C4"/>
+<circle cx="486.7" cy="363.4" r="5" fill="#7FD1C4"/>
+<circle cx="567.6" cy="373.7" r="5" fill="#7FD1C4"/>
+<circle cx="561.6" cy="384.2" r="5" fill="#7FD1C4"/>
+<circle cx="477.9" cy="367.7" r="5" fill="#7FD1C4"/>
+<circle cx="498.2" cy="368.4" r="5" fill="#7FD1C4"/>
+<circle cx="400.1" cy="363.6" r="5" fill="#7FD1C4"/>
+<circle cx="546.0" cy="353.6" r="5" fill="#7FD1C4"/>
+<circle cx="374.4" cy="375.8" r="5" fill="#7FD1C4"/>
+<circle cx="426.8" cy="372.3" r="5" fill="#7FD1C4"/>
+<circle cx="469.6" cy="365.0" r="5" fill="#7FD1C4"/>
+<circle cx="587.4" cy="359.4" r="5" fill="#7FD1C4"/>
+<circle cx="456.5" cy="359.7" r="5" fill="#7FD1C4"/>
+<circle cx="769.7" cy="362.5" r="5" fill="#7FD1C4"/>
+<circle cx="707.7" cy="380.4" r="5" fill="#7FD1C4"/>
+<circle cx="699.8" cy="373.2" r="5" fill="#7FD1C4"/>
+<circle cx="830.6" cy="355.8" r="5" fill="#7FD1C4"/>
+<circle cx="641.8" cy="360.7" r="5" fill="#7FD1C4"/>
+<circle cx="799.4" cy="375.4" r="5" fill="#7FD1C4"/>
+<circle cx="681.2" cy="364.6" r="5" fill="#7FD1C4"/>
+<circle cx="667.8" cy="369.4" r="5" fill="#7FD1C4"/>
+<circle cx="901.6" cy="378.5" r="5" fill="#7FD1C4"/>
+<circle cx="1092.7" cy="388.3" r="5" fill="#7FD1C4"/>
+<circle cx="1056.6" cy="388.5" r="5" fill="#7FD1C4"/>
+<circle cx="896.1" cy="363.0" r="5" fill="#7FD1C4"/>
+<circle cx="1372.4" cy="381.5" r="5" fill="#7FD1C4"/>
+<circle cx="1247.9" cy="387.8" r="5" fill="#7FD1C4"/>
+<circle cx="1295.0" cy="383.1" r="5" fill="#7FD1C4"/>
+<path d="M714.0,404 l10,-12 l9,10 l9,-13 l10,12 l9,-9" fill="none" stroke="#C97D10" stroke-width="3" stroke-linejoin="round"/>
+<path d="M726.0,421 C730.95,428.65 732.75,434.95 726.0,436.75 C719.25,434.95 721.05,428.65 726.0,421 Z" fill="#C97D10"/>
+<path d="M748.0,445 C754.05,454.35 756.25,462.05 748.0,464.25 C739.75,462.05 741.95,454.35 748.0,445 Z" fill="#C97D10"/>
+<path d="M736.0,482 C740.4,488.8 742.0,494.4 736.0,496.0 C730.0,494.4 731.6,488.8 736.0,482 Z" fill="#C97D10"/>
+<path d="M754.0,509 C757.85,514.95 759.25,519.85 754.0,521.25 C748.75,519.85 750.15,514.95 754.0,509 Z" fill="#C97D10"/>
+<path d="M978.0,404 l10,-12 l9,10 l9,-13 l10,12 l9,-9" fill="none" stroke="#C97D10" stroke-width="3" stroke-linejoin="round"/>
+<path d="M990.0,421 C994.95,428.65 996.75,434.95 990.0,436.75 C983.25,434.95 985.05,428.65 990.0,421 Z" fill="#C97D10"/>
+<path d="M1012.0,445 C1018.05,454.35 1020.25,462.05 1012.0,464.25 C1003.75,462.05 1005.95,454.35 1012.0,445 Z" fill="#C97D10"/>
+<path d="M1000.0,482 C1004.4,488.8 1006.0,494.4 1000.0,496.0 C994.0,494.4 995.6,488.8 1000.0,482 Z" fill="#C97D10"/>
+<path d="M1018.0,509 C1021.85,514.95 1023.25,519.85 1018.0,521.25 C1012.75,519.85 1014.15,514.95 1018.0,509 Z" fill="#C97D10"/>
+<path d="M1400,371.0 H1420" stroke="#13897C" stroke-width="3" marker-end="url(#aht)"/>
+<circle cx="1462" cy="371.0" r="38" fill="#13897C"/>
+<text x="1462" y="368.0" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle" >Won</text>
+<text x="1462" y="387.0" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle" >projects</text>
+<rect x="614" y="530" width="252" height="126" rx="14" fill="#F7E6C6"/>
+<text x="632" y="566" font-family="'Plus Jakarta Sans', sans-serif" font-size="19" font-weight="800" fill="#C97D10" text-anchor="start" >The website leaks</text>
+<text x="632" y="594" font-family="'Plus Jakarta Sans', sans-serif" font-size="15.5" font-weight="500" fill="#0A1630" text-anchor="start" >A brochure site with no</text>
+<text x="632" y="616" font-family="'Plus Jakarta Sans', sans-serif" font-size="15.5" font-weight="500" fill="#0A1630" text-anchor="start" >answers, no proof and no</text>
+<text x="632" y="638" font-family="'Plus Jakarta Sans', sans-serif" font-size="15.5" font-weight="500" fill="#0A1630" text-anchor="start" >easy way to start.</text>
+<rect x="878" y="530" width="252" height="126" rx="14" fill="#F7E6C6"/>
+<text x="896" y="566" font-family="'Plus Jakarta Sans', sans-serif" font-size="19" font-weight="800" fill="#C97D10" text-anchor="start" >The follow-up leaks</text>
+<text x="896" y="594" font-family="'Plus Jakarta Sans', sans-serif" font-size="15.5" font-weight="500" fill="#0A1630" text-anchor="start" >Enquiries land in a shared</text>
+<text x="896" y="616" font-family="'Plus Jakarta Sans', sans-serif" font-size="15.5" font-weight="500" fill="#0A1630" text-anchor="start" >inbox with no owner, and</text>
+<text x="896" y="638" font-family="'Plus Jakarta Sans', sans-serif" font-size="15.5" font-weight="500" fill="#0A1630" text-anchor="start" >replies come tomorrow.</text>
+<path d="M212.0,522 V418" stroke="#55647D" stroke-width="2" fill="none" stroke-dasharray="4 5" marker-end="url(#ah)"/>
+<rect x="86" y="530" width="516" height="126" rx="14" fill="none" stroke="#C9D2DE" stroke-dasharray="6 6"/>
+<text x="104" y="566" font-family="'Plus Jakarta Sans', sans-serif" font-size="19" font-weight="800" fill="#55647D" text-anchor="start" >More ad spend</text>
+<text x="104" y="594" font-family="'Plus Jakarta Sans', sans-serif" font-size="15.5" font-weight="500" fill="#55647D" text-anchor="start" >pours more buyers in at the start, but they still drain out</text>
+<text x="104" y="616" font-family="'Plus Jakarta Sans', sans-serif" font-size="15.5" font-weight="500" fill="#55647D" text-anchor="start" >further down the pipe.</text>
+<rect x="80" y="708" width="1440" height="132" rx="16" fill="#FFFFFF" stroke="#C5CFDC"/>
+<text x="112" y="752" font-family="'Plus Jakarta Sans', sans-serif" font-size="19" font-weight="700" fill="#0A1630" text-anchor="start" >A construction company fixed both leaks:</text>
+<text x="112" y="780" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="400" fill="#55647D" text-anchor="start" >a website built around buyers’ questions,</text>
+<text x="112" y="802" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="400" fill="#55647D" text-anchor="start" >and an AI agent and CRM following up every lead.</text>
+<line x1="612" y1="736" x2="612" y2="812" stroke="#C5CFDC"/>
+<text x="640" y="780" font-family="'Plus Jakarta Sans', sans-serif" font-size="40" font-weight="800" fill="#13897C" text-anchor="start" >2.5×</text>
+<text x="640" y="810" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="500" fill="#55647D" text-anchor="start" >qualified enquiries</text>
+<line x1="912" y1="736" x2="912" y2="812" stroke="#C5CFDC"/>
+<text x="940" y="780" font-family="'Plus Jakarta Sans', sans-serif" font-size="40" font-weight="800" fill="#13897C" text-anchor="start" >&lt; 5 min</text>
+<text x="940" y="810" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="500" fill="#55647D" text-anchor="start" >to the first reply</text>
+<line x1="1212" y1="736" x2="1212" y2="812" stroke="#C5CFDC"/>
+<text x="1240" y="780" font-family="'Plus Jakarta Sans', sans-serif" font-size="40" font-weight="800" fill="#13897C" text-anchor="start" >38%</text>
+<text x="1240" y="810" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="500" fill="#55647D" text-anchor="start" >of site surveys booked online</text>
+</svg>
