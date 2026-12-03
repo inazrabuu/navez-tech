@@ -3,9 +3,14 @@
 # Triggers the Cloudflare Pages deploy hook stored as an environment secret.
 name: Daily publish
 
+# GitHub runs schedules "best effort": runs can be delayed, and at the top of the hour
+# (peak load) they can be dropped entirely. So we avoid :00 and run three times each
+# morning; an extra rebuild with no changes is harmless.
 on:
   schedule:
-    - cron: "0 23 * * *" # 23:00 UTC = 06:00 WIB (GitHub may start scheduled runs a few minutes late)
+    - cron: "17 22 * * *" # 05:17 WIB
+    - cron: "41 22 * * *" # 05:41 WIB
+    - cron: "23 0 * * *" # 07:23 WIB, backup in case both early runs were dropped
   workflow_dispatch: # "Run workflow" button in the Actions tab, for an on-demand rebuild
 
 permissions: {}
