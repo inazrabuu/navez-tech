@@ -1,0 +1,9 @@
+{{- /*
+  Decorative backdrop for a dark metric panel: brand-soft grid tiles plus a blurred brand glow, top right.
+  The parent needs `relative overflow-hidden bg-ink`, and its content `relative` so it sits above the backdrop.
+  Used by the case-study card (no cover) and the home page featured case study.
+  Params (dict):
+    glow string  size utility for the glow (default "size-48")
+*/ -}}
+<div class="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,var(--color-brand-soft)_1px,transparent_1px),linear-gradient(to_bottom,var(--color-brand-soft)_1px,transparent_1px)] bg-size-[2rem_2rem] opacity-10" aria-hidden="true"></div>
+<div class="pointer-events-none absolute -top-16 -right-16 {{ or .glow "size-48" }} rounded-full bg-brand opacity-40 blur-3xl transition-opacity duration-200 ease-out group-hover:opacity-60" aria-hidden="true"></div>

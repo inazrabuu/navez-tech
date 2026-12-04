@@ -15,8 +15,7 @@
   {{- else if $result }}{{ with $result }}
   {{- /* No photo: the headline result is the visual. Dark panel, metric large, subtle grid texture from the brand tokens. */ -}}
   <div class="relative flex min-h-40 flex-col justify-end overflow-hidden bg-ink p-6 text-white">
-    <div class="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,var(--color-brand-soft)_1px,transparent_1px),linear-gradient(to_bottom,var(--color-brand-soft)_1px,transparent_1px)] bg-size-[2rem_2rem] opacity-10" aria-hidden="true"></div>
-    <div class="pointer-events-none absolute -top-16 -right-16 size-48 rounded-full bg-brand opacity-40 blur-3xl transition-opacity duration-200 ease-out group-hover:opacity-60" aria-hidden="true"></div>
+    {{ partial "components/metric-backdrop.html" (dict) }}
     <p class="relative text-4xl leading-none font-bold tracking-tight whitespace-nowrap md:text-5xl">{{ .metric }}</p>
     <p class="relative mt-2 text-sm text-white/75">{{ .label }}</p>
   </div>
