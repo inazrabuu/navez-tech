@@ -25,6 +25,7 @@ faq:
     a: Both are sold through partners. SAP Business One is offered as licences or as a subscription, and Business Central as a per-user Microsoft subscription. Exact prices differ by partner, region and user type, so ask each partner for a written quote covering software and services.
   - q: Can we switch ERP later if we choose wrong?
     a: Yes, but it is costly. You repeat process mapping, data migration and training. Spending a few weeks on discovery and an honest shortlist before you sign is far cheaper than a second implementation.
+share_image: share-which-erp-sounds-like-you.png
 draft: false
 ---
 
@@ -101,6 +102,8 @@ For any platform, ask the partner to show, in a demo with your own data, how tax
 - **If** your main need is accounting, tax and basic inventory for one company, **then look at Accurate or Jurnal first** (see the next section).
 - **If** you can't decide, **then you probably haven't mapped your processes yet.** Do that before any demo.
 
+![Which one sounds like your company? Start from how you work, not from the brand. A distributor and maker that sells through its website, Tokopedia and distributors and makes some of its own products needs inventory, manufacturing, CRM and e-commerce: shortlist Odoo. A subsidiary whose head office runs SAP and wants numbers reported its way needs group reporting, finance and inventory: shortlist SAP Business One. A Microsoft-first company that lives in Outlook, Excel and Teams and wants everything in Power BI: shortlist Business Central. A small trading company that just needs clean books, tax invoices and basic stock for one company: look at Accurate or Jurnal first. If you are honestly not sure, map your processes before any demo.](which-erp-sounds-like-you.svg)
+
 ## When are Accurate or Jurnal enough?
 
 **If your main need is finance, tax and basic inventory, an Indonesian accounting-led system such as Accurate or Jurnal is often enough, and quicker to start.** Both are built in Indonesia, with local tax and reporting as a core focus.
@@ -131,6 +134,8 @@ Our [ERP implementation guide](/insights/erp-implementation-guide/) covers each 
 - **Internal time:** the hours your own key users spend on the project
 
 A cheaper licence can still be the more expensive choice if it needs heavy customisation or there is no strong local partner to support it.
+
+![The licence is only the tip of the ERP bill. Above the waterline is the software licence or subscription, which most quotes lead with. Below the waterline: implementation, integrations, customisation, hosting, training and adoption, support and upgrades, internal time and add-ons. A cheaper licence can cost more if it needs heavy customisation, or if there is no strong local partner to keep Indonesian tax settings up to date. Compare the total cost over three to five years, not the licence line on the quote.](erp-total-cost-iceberg.svg)
 
 ## What does an Odoo implementation look like in practice?
 

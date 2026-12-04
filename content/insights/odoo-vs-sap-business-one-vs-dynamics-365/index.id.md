@@ -25,6 +25,7 @@ faq:
     a: Keduanya dijual melalui partner. SAP Business One ditawarkan dalam bentuk lisensi atau langganan, dan Business Central dalam bentuk langganan Microsoft per user. Harga pastinya berbeda menurut partner, wilayah, dan jenis user, jadi minta penawaran tertulis dari setiap partner yang mencakup software dan jasa.
   - q: Bisakah kami ganti ERP nanti kalau ternyata salah pilih?
     a: Bisa, tetapi mahal. Anda harus mengulang pemetaan proses, migrasi data, dan pelatihan. Meluangkan beberapa minggu untuk discovery dan shortlist yang jujur sebelum tanda tangan jauh lebih murah daripada implementasi kedua.
+share_image: share-which-erp-sounds-like-you.png
 draft: false
 ---
 
@@ -101,6 +102,8 @@ Untuk platform apa pun, minta partner menunjukkan lewat demo dengan data Anda se
 - **Kalau** kebutuhan utama Anda adalah akuntansi, pajak, dan inventory dasar untuk satu perusahaan, **lihat Accurate atau Jurnal lebih dulu** (lihat bagian berikutnya).
 - **Kalau** Anda belum bisa memutuskan, **kemungkinan besar proses Anda belum dipetakan.** Lakukan itu sebelum demo apa pun.
 
+![Mana yang paling mirip dengan perusahaan Anda? Mulailah dari cara kerja Anda, bukan dari mereknya. Distributor sekaligus produsen yang berjualan lewat website, Tokopedia, dan distributor serta memproduksi sebagian produknya sendiri butuh inventory, manufaktur, CRM, dan e-commerce: masukkan Odoo ke shortlist. Anak perusahaan yang kantor pusatnya memakai SAP dan ingin laporan sesuai format mereka butuh laporan grup, keuangan, dan inventory: masukkan SAP Business One ke shortlist. Perusahaan yang sehari-hari memakai Outlook, Excel, dan Teams dan ingin semuanya di Power BI: masukkan Business Central ke shortlist. Perusahaan dagang kecil yang hanya butuh pembukuan rapi, faktur pajak, dan stok dasar untuk satu perusahaan: lihat Accurate atau Jurnal lebih dulu. Kalau Anda belum yakin, petakan proses Anda sebelum demo apa pun.](which-erp-sounds-like-you.svg)
+
 ## Kapan Accurate atau Jurnal sudah cukup?
 
 **Kalau kebutuhan utama Anda adalah keuangan, pajak, dan inventory dasar, sistem lokal berbasis akuntansi seperti Accurate atau Jurnal sering sudah cukup, dan lebih cepat dimulai.** Keduanya buatan Indonesia, dengan pajak dan pelaporan lokal sebagai fokus utama.
@@ -131,6 +134,8 @@ Keduanya cocok untuk perusahaan dagang dan jasa dengan satu entitas dan stok yan
 - **Waktu internal:** jam kerja key user Anda sendiri yang tersita untuk proyek
 
 Lisensi yang lebih murah tetap bisa menjadi pilihan yang lebih mahal kalau butuh banyak kustomisasi atau tidak ada partner lokal yang kuat untuk mendukungnya.
+
+![Lisensi hanyalah puncak dari tagihan ERP. Di atas permukaan ada lisensi atau langganan software, yang biasanya paling ditonjolkan di penawaran. Di bawah permukaan: implementasi, integrasi, kustomisasi, hosting, pelatihan dan adopsi, dukungan dan upgrade, waktu internal, serta add-on. Lisensi yang lebih murah bisa lebih mahal kalau butuh banyak kustomisasi, atau kalau tidak ada partner lokal yang kuat untuk menjaga pengaturan pajak Indonesia tetap terbaru. Bandingkan total biaya selama tiga sampai lima tahun, bukan hanya baris lisensi di penawaran.](erp-total-cost-iceberg.svg)
 
 ## Seperti apa implementasi Odoo dalam praktik?
 
