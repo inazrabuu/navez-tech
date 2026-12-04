@@ -1,0 +1,12 @@
+# Optional: deploy from the command line instead of the dashboard:
+#   npx wrangler deploy --config ops/cloudflare-daily-publish/wrangler.toml
+#   npx wrangler secret put DEPLOY_HOOK_URL --config ops/cloudflare-daily-publish/wrangler.toml
+name = "navez-daily-publish"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[triggers]
+crons = ["17 22 * * *"] # 05:17 WIB daily
+
+[observability]
+enabled = true # keep invocation logs so each morning's run is visible

@@ -43,7 +43,7 @@ npm run check                   # build + htmltest (broken links) — run before
 
 Cloudflare Pages build settings: build command `npm run build`, output `public`, env `HUGO_VERSION=0.170.0`, `NODE_VERSION=22`. Every push to `main` deploys (and every CMS save is a commit to `main`).
 
-**Scheduled publishing:** content dated in the future is skipped by production builds. `.github/workflows/daily-publish.yml` calls the Cloudflare Pages deploy hook (GitHub environment `prod`, secret `CF_DEPLOY_HOOK`) three times each morning (05:17, 05:41 and 07:23 WIB; GitHub schedules are best-effort and drop runs at the top of the hour, so never schedule at :00), so an article with `date: <plan date>` goes live that morning. Use a future `date` for finished, scheduled articles and `draft: true` only for unfinished ones. Manual rebuild: Actions → Daily publish → Run workflow.
+**Scheduled publishing:** content dated in the future is skipped by production builds. A Cloudflare Worker (`navez-daily-publish`, code in `ops/cloudflare-daily-publish/`) calls the Pages deploy hook from a Cron Trigger at 05:17 WIB daily, so an article with `date: <plan date>` goes live that morning (GitHub scheduled workflows never fired for this repo, so don't rely on them). Use a future `date` for finished, scheduled articles and `draft: true` only for unfinished ones. Manual rebuild: GitHub Actions → Daily publish → Run workflow (or the Worker's scheduled-event test).
 
 Progress log, decisions and next steps: `docs/progress.md` (keep it updated when something significant changes).
 

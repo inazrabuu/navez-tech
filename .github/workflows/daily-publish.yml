@@ -1,17 +1,10 @@
-# Daily rebuild so future-dated content goes live on its date (Hugo skips
-# articles dated in the future, so a rebuild on the day publishes them).
-# Triggers the Cloudflare Pages deploy hook stored as an environment secret.
+# Manual backup for the daily rebuild. The scheduled rebuild now runs as a Cloudflare
+# Worker Cron Trigger (ops/cloudflare-daily-publish/worker.js) because GitHub never fired
+# this workflow's schedule. Use "Run workflow" in the Actions tab to rebuild on demand.
 name: Daily publish
 
-# GitHub runs schedules "best effort": runs can be delayed, and at the top of the hour
-# (peak load) they can be dropped entirely. So we avoid :00 and run three times each
-# morning; an extra rebuild with no changes is harmless.
 on:
-  schedule:
-    - cron: "17 22 * * *" # 05:17 WIB
-    - cron: "41 22 * * *" # 05:41 WIB
-    - cron: "23 0 * * *" # 07:23 WIB, backup in case both early runs were dropped
-  workflow_dispatch: # "Run workflow" button in the Actions tab, for an on-demand rebuild
+  workflow_dispatch: # "Run workflow" button in the Actions tab
 
 permissions: {}
 
