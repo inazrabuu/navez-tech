@@ -25,6 +25,7 @@ faq:
     a: Pantau mean time to detect (MTTD), mean time to respond (MTTR), volume alert, tingkat false positive, dan seberapa banyak sistem Anda yang benar-benar mengirim log. Minta angka ini di laporan bulanan dan tinjau bersama provider setiap kuartal.
   - q: Apakah UU PDP mewajibkan SOC?
     a: "Undang-Undang Pelindungan Data Pribadi (UU PDP) tidak menyebut SOC, tetapi mewajibkan langkah keamanan yang memadai dan pemberitahuan kebocoran data tepat waktu. Anda tidak bisa memberi tahu tepat waktu tentang kebocoran yang tidak pernah terdeteksi, jadi monitoring dan logging mendukung kepatuhan Anda. Pastikan interpretasi hukumnya dengan penasihat hukum Anda."
+share_image: share-soc-168-hours.png
 draft: false
 ---
 
@@ -73,11 +74,15 @@ Istilah-istilah ini saling tumpang tindih dan provider memakainya dengan longgar
 | Risiko utama | Bergantung pada orang kunci, kelelahan di shift malam, sulit merekrut | Alert yang generik, eskalasi lambat, hak bertindak terbatas | Kepemilikan tidak jelas ketika insiden melewati batas tanggung jawab |
 | Paling cocok untuk | Perusahaan besar dengan risiko, anggaran, dan pemimpin keamanan | Perusahaan menengah tanpa staf keamanan | Sebagian besar perusahaan yang sedang tumbuh dan punya kapasitas IT |
 
+![Pukul 3 pagi di hari Sabtu: alert yang sama, ditangani dengan tiga cara. Pukul 03.07 ada login admin ke email cloud Anda dari negara yang tidak dikenal, lalu muncul aturan forwarding di mailbox tim keuangan. Tim internal yang hanya bekerja di jam kantor: alert masuk ke antrean yang tidak dipantau siapa pun, penyerang terus membaca email keuangan sepanjang akhir pekan, dan baru ada yang melihatnya Senin pukul 08.00. Managed SOC yang berjaga 24/7 sesuai kontrak: analyst memeriksa alert pukul 03.09, menonaktifkan akun sebagai tindakan yang sudah disepakati pukul 03.15, dan menelepon kontak Anda pukul 03.20. Hybrid, SOC di malam hari dan penanggung jawab internal di siang hari: SOC menahan serangan pukul 03.09, penanggung jawab internal meninjaunya dengan konteks bisnis pukul 08.00, dan hari Senin tim keuangan diperingatkan serta MFA diperketat. Contoh linimasa untuk ilustrasi, waktu respons sebenarnya tergantung kontrak Anda.](soc-3am-saturday.svg)
+
 ## Berapa orang yang dibutuhkan SOC 24/7?
 
 **Cakupan tanpa henti umumnya butuh lima analyst atau lebih ditambah seorang lead, belum termasuk tools.** Hitungannya sederhana dan biasanya mengejutkan.
 
 Satu minggu ada 168 jam. Satu analyst bekerja kira-kira 40 jam per minggu. Dari pembagian itu, Anda butuh sedikit di atas empat orang hanya untuk mengisi setiap kursi satu kali, tanpa ada yang cuti. Setelah memperhitungkan cuti tahunan, hari libur nasional, sakit, pelatihan, dan sesekali karyawan yang resign, angkanya umumnya naik menjadi lima orang atau lebih untuk satu kursi sepanjang waktu. Dan satu kursi berarti satu orang sendirian di malam hari, yang oleh banyak tim dianggap terlalu tipis untuk menangani insiden serius.
+
+![Siapa yang memantau sistem Anda pukul 3 pagi? Satu minggu ada 168 jam. Jam kantor, Senin sampai Jumat pukul 08.00 sampai 17.00, hanya mencakup 45 jam, sehingga 123 jam tidak dipantau siapa pun, misalnya saat ada login admin mencurigakan hari Sabtu pukul 03.00. 168 jam dibagi 40 jam kerja satu analyst berarti lebih dari 4 orang hanya untuk mengisi satu kursi satu kali. Tambahkan cuti, hari libur nasional, sakit, pelatihan, dan karyawan yang resign, maka dibutuhkan 5 analyst atau lebih ditambah seorang lead, belum termasuk tools. Managed SOC membagi orang dan tools itu ke banyak klien, karena itu biasanya menjadi cara yang realistis bagi perusahaan menengah untuk mendapat cakupan 24/7.](soc-168-hours.svg)
 
 Selain analyst, SOC internal biasanya juga butuh:
 

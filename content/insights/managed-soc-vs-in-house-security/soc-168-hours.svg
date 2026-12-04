@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#55647D"/></marker>
+<marker id="aht" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#13897C"/></marker>
+<marker id="aha" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C97D10"/></marker>
+</defs>
+<rect width="1600" height="900" fill="#EEF2F6"/>
+<text x="80" y="100" font-family="'Plus Jakarta Sans', sans-serif" font-size="46" font-weight="800" fill="#0A1630" text-anchor="start" >Who’s watching your systems at 3am?</text>
+<text x="80" y="142" font-family="'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="400" fill="#55647D" text-anchor="start" >Attackers don’t keep office hours. A week has 168 of them.</text>
+<rect x="80" y="186" width="940" height="534" rx="18" fill="#FFFFFF" stroke="#C5CFDC"/>
+<text x="166.5" y="226" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="600" fill="#55647D" text-anchor="middle" >00:00</text>
+<text x="382.5" y="226" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="600" fill="#55647D" text-anchor="middle" >06:00</text>
+<text x="598.5" y="226" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="600" fill="#55647D" text-anchor="middle" >12:00</text>
+<text x="814.5" y="226" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="600" fill="#55647D" text-anchor="middle" >18:00</text>
+<text x="994.5" y="226" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="600" fill="#55647D" text-anchor="middle" >23:00</text>
+<text x="136" y="271.0" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="700" fill="#0A1630" text-anchor="end" >Mon</text>
+<rect x="150" y="240" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="186" y="240" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="222" y="240" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="258" y="240" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="294" y="240" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="330" y="240" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="366" y="240" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="402" y="240" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="438" y="240" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="474" y="240" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="510" y="240" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="546" y="240" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="582" y="240" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="618" y="240" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="654" y="240" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="690" y="240" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="726" y="240" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="762" y="240" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="798" y="240" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="834" y="240" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="870" y="240" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="906" y="240" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="942" y="240" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="978" y="240" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<text x="136" y="326.0" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="700" fill="#0A1630" text-anchor="end" >Tue</text>
+<rect x="150" y="295" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="186" y="295" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="222" y="295" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="258" y="295" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="294" y="295" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="330" y="295" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="366" y="295" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="402" y="295" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="438" y="295" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="474" y="295" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="510" y="295" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="546" y="295" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="582" y="295" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="618" y="295" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="654" y="295" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="690" y="295" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="726" y="295" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="762" y="295" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="798" y="295" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="834" y="295" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="870" y="295" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="906" y="295" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="942" y="295" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="978" y="295" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<text x="136" y="381.0" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="700" fill="#0A1630" text-anchor="end" >Wed</text>
+<rect x="150" y="350" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="186" y="350" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="222" y="350" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="258" y="350" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="294" y="350" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="330" y="350" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="366" y="350" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="402" y="350" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="438" y="350" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="474" y="350" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="510" y="350" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="546" y="350" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="582" y="350" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="618" y="350" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="654" y="350" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="690" y="350" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="726" y="350" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="762" y="350" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="798" y="350" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="834" y="350" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="870" y="350" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="906" y="350" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="942" y="350" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="978" y="350" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<text x="136" y="436.0" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="700" fill="#0A1630" text-anchor="end" >Thu</text>
+<rect x="150" y="405" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="186" y="405" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="222" y="405" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="258" y="405" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="294" y="405" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="330" y="405" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="366" y="405" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="402" y="405" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="438" y="405" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="474" y="405" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="510" y="405" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="546" y="405" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="582" y="405" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="618" y="405" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="654" y="405" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="690" y="405" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="726" y="405" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="762" y="405" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="798" y="405" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="834" y="405" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="870" y="405" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="906" y="405" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="942" y="405" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="978" y="405" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<text x="136" y="491.0" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="700" fill="#0A1630" text-anchor="end" >Fri</text>
+<rect x="150" y="460" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="186" y="460" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="222" y="460" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="258" y="460" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="294" y="460" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="330" y="460" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="366" y="460" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="402" y="460" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="438" y="460" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="474" y="460" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="510" y="460" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="546" y="460" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="582" y="460" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="618" y="460" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="654" y="460" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="690" y="460" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="726" y="460" width="33" height="52" rx="5" fill="#13897C"/>
+<rect x="762" y="460" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="798" y="460" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="834" y="460" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="870" y="460" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="906" y="460" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="942" y="460" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="978" y="460" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<text x="136" y="546.0" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="700" fill="#0A1630" text-anchor="end" >Sat</text>
+<rect x="150" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="186" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="222" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="258" y="515" width="33" height="52" rx="5" fill="#C97D10"/>
+<rect x="294" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="330" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="366" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="402" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="438" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="474" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="510" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="546" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="582" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="618" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="654" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="690" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="726" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="762" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="798" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="834" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="870" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="906" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="942" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="978" y="515" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<text x="136" y="601.0" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="700" fill="#0A1630" text-anchor="end" >Sun</text>
+<rect x="150" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="186" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="222" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="258" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="294" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="330" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="366" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="402" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="438" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="474" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="510" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="546" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="582" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="618" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="654" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="690" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="726" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="762" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="798" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="834" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="870" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="906" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="942" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="978" y="570" width="33" height="52" rx="5" fill="#D3DAE4"/>
+<rect x="301.0" y="522" width="312" height="38" rx="19.0" fill="#F7E6C6" stroke="#C97D10" stroke-width="1.5"/><text x="317.0" y="546.0" font-family="'Plus Jakarta Sans', sans-serif" font-size="15.5" font-weight="700" fill="#C97D10" text-anchor="start" >Sat 03:00 · A suspicious admin login</text>
+<rect x="150" y="659" width="18" height="18" rx="4" fill="#13897C"/><text x="178" y="673" font-family="'Plus Jakarta Sans', sans-serif" font-size="15.5" font-weight="600" fill="#0A1630" text-anchor="start" >Office hours, Mon–Fri 08:00–17:00: 45 hours</text>
+<rect x="580" y="659" width="18" height="18" rx="4" fill="#D3DAE4"/><text x="608" y="673" font-family="'Plus Jakarta Sans', sans-serif" font-size="15.5" font-weight="600" fill="#0A1630" text-anchor="start" >Nobody watching: 123 hours</text>
+<rect x="1060" y="186" width="460" height="534" rx="18" fill="#0A1630"/>
+<text x="1096" y="238" font-family="'Plus Jakarta Sans', sans-serif" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="start" >Why 24/7 takes a team</text>
+<text x="1096" y="308" font-family="'Plus Jakarta Sans', sans-serif" font-size="36" font-weight="800" fill="#7FD1C4" text-anchor="start" >168</text>
+<text x="1216" y="304" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="500" fill="#D5DEEC" text-anchor="start" >hours in a week</text>
+<line x1="1096" y1="330" x2="1484" y2="330" stroke="#24365E"/>
+<text x="1096" y="374" font-family="'Plus Jakarta Sans', sans-serif" font-size="36" font-weight="800" fill="#7FD1C4" text-anchor="start" >÷ 40</text>
+<text x="1216" y="370" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="500" fill="#D5DEEC" text-anchor="start" >hours one analyst works</text>
+<line x1="1096" y1="396" x2="1484" y2="396" stroke="#24365E"/>
+<text x="1096" y="440" font-family="'Plus Jakarta Sans', sans-serif" font-size="36" font-weight="800" fill="#7FD1C4" text-anchor="start" >4+</text>
+<text x="1216" y="436" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="500" fill="#D5DEEC" text-anchor="start" >people to fill one seat once</text>
+<text x="1096" y="516" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="500" fill="#BFCBE0" text-anchor="start" >Then add leave, public holidays,</text>
+<text x="1096" y="540" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="500" fill="#BFCBE0" text-anchor="start" >sick days, training and resignations.</text>
+<circle cx="1120" cy="594" r="9" fill="#7FD1C4"/><path d="M1105,624 q0,-20 15,-20 q15,0 15,20 z" fill="#7FD1C4"/>
+<circle cx="1170" cy="594" r="9" fill="#7FD1C4"/><path d="M1155,624 q0,-20 15,-20 q15,0 15,20 z" fill="#7FD1C4"/>
+<circle cx="1220" cy="594" r="9" fill="#7FD1C4"/><path d="M1205,624 q0,-20 15,-20 q15,0 15,20 z" fill="#7FD1C4"/>
+<circle cx="1270" cy="594" r="9" fill="#7FD1C4"/><path d="M1255,624 q0,-20 15,-20 q15,0 15,20 z" fill="#7FD1C4"/>
+<circle cx="1320" cy="594" r="9" fill="#7FD1C4"/><path d="M1305,624 q0,-20 15,-20 q15,0 15,20 z" fill="#7FD1C4"/>
+<text x="1376" y="612" font-family="'Plus Jakarta Sans', sans-serif" font-size="30" font-weight="800" fill="#BFCBE0" text-anchor="middle" >+</text>
+<circle cx="1426" cy="594" r="9" fill="#C97D10"/><path d="M1411,624 q0,-20 15,-20 q15,0 15,20 z" fill="#C97D10"/>
+<text x="1096" y="672" font-family="'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="start" >5+ analysts and a lead,</text>
+<text x="1096" y="700" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="500" fill="#BFCBE0" text-anchor="start" >before you count any tools.</text>
+<text x="80" y="782" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="500" fill="#0A1630" text-anchor="start" >A managed SOC spreads those people and tools across many clients, which is why it’s usually</text>
+<text x="80" y="810" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="500" fill="#0A1630" text-anchor="start" >the realistic way for a mid-sized company to get 24/7 coverage.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplMWZmYTJhZS04MGZiLTRkZDYtODlhMy1mMGQ5ZTdhNDFiMzgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaH5c579qJWp+zwJ5BL7Zz70AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyMGE1ODdmOC01ZjY0LTQzN2YtODkwYS01MjQ5ZDA2ZTM4MDdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNohFbgG8wGc5yCq7QPI1pvGAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggZS4z8qzLMI6L7+xIuSgXdCNcnfokHcBFWZYVRNa3paKkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMH/jgXz4LHuSbD2RouEwHsAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICUg2Bw/RJgF5Hhaq3dBQO9teqCQwV8lS7yNjGmKTsdrZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUkFZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmUxZmZhMmFlLTgwZmItNGRkNi04OWEzLWYwZDllN2E0MWIzOC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmVmZjNiOGE3LTRkMGUtNDA2Mi04ZGYyLTFlZTcyYTVlMDVmYnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBlLjPyrMswjovv7Ei5KBd0I1yd+iQdwEVZlhVE1reloqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggpCHrtc4gqSn40F+Le4NT1938UMaEKGintrZY/KDpxe6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggeVye2OtXxcmEo3M3jetadcznvWU98TzoZ7FOk+l4UzN0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMN1T1cQHFv3x1vlnXo0tYqsVSRfnOJ3N7K9Oms2sOD/lmflAoizgMSeKEpDlNEK6UwrzZLhiqycRW87OO8QIPg=</c2pa:manifest></metadata></svg>

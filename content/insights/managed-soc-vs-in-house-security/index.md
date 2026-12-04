@@ -25,6 +25,7 @@ faq:
     a: Track mean time to detect (MTTD), mean time to respond (MTTR), alert volume, false positive rate and how much of your environment actually sends logs. Ask for these in monthly reports and review them with the provider every quarter.
   - q: Does UU PDP require a SOC?
     a: "Indonesia's Personal Data Protection Law (UU PDP) does not name a SOC, but it requires appropriate security measures and timely breach notification. You cannot notify on time about a breach you never detect, so monitoring and logging support your compliance. Confirm legal interpretations with your legal adviser."
+share_image: share-soc-168-hours.png
 draft: false
 ---
 
@@ -73,11 +74,15 @@ The labels overlap and providers use them loosely. In practice, check three thin
 | Main risks | Key-person dependency, burnout on night shifts, hiring difficulty | Generic alerts, slow escalation, limited action rights | Unclear ownership when an incident crosses the line |
 | Best for | Large companies with high risk, budget and a security leader | Mid-sized companies without security staff | Most growing companies with some IT capacity |
 
+![3am on a Saturday: the same alert handled three ways. At 03:07 an admin signs in to your cloud email from an unknown country, then a forwarding rule is created on the finance mailbox. In-house team, office hours only: the alert lands in a queue nobody is watching, the attacker keeps reading finance email all weekend, and someone sees it on Monday at 08:00. Managed SOC, 24/7 by contract: an analyst triages the alert at 03:09, disables the account as a pre-agreed action at 03:15 and calls your named contact at 03:20. Hybrid, SOC at night and your owner by day: the SOC contains it at 03:09, your internal owner reviews it with business context at 08:00, and on Monday finance is warned and MFA is tightened. Example timeline for illustration; real response times depend on your contract.](soc-3am-saturday.svg)
+
 ## How many people does a 24/7 SOC need?
 
 **Continuous coverage commonly takes five or more analysts plus a lead, before you count tools.** The math is simple and usually surprises people.
 
 A week has 168 hours. One analyst works roughly 40 hours a week. Dividing gives a little over four people just to fill every seat once, with nobody on leave. Once you add annual leave, public holidays, sick days, training and the occasional resignation, the number commonly rises to five or more for a single seat around the clock. And one seat means one person alone at night, which many teams consider too thin for a serious incident.
+
+![Who is watching your systems at 3am? A week has 168 hours. Office hours, Monday to Friday 08:00 to 17:00, cover 45 of them, leaving 123 hours with nobody watching, such as a suspicious admin login on Saturday at 03:00. 168 hours divided by the 40 hours one analyst works means more than 4 people to fill one seat once. Add leave, public holidays, sick days, training and resignations, and it takes 5 or more analysts plus a lead, before any tools. A managed SOC spreads those people and tools across many clients, which is why it is usually the realistic way for a mid-sized company to get 24/7 coverage.](soc-168-hours.svg)
 
 On top of the analysts, an in-house SOC usually needs:
 
