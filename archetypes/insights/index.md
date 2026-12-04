@@ -12,6 +12,7 @@ answer_summary: |
 faq: []
 cover: ""
 cover_alt: ""
+share_image: ""
 draft: true
 ---
 

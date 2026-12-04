@@ -25,6 +25,7 @@ faq:
     a: Cocok, untuk pertanyaan yang bisa dijawab dari data live, seperti status pesanan, pengiriman, dan stok. Buat agent read-only di awal, batasi pada jenis pertanyaan tertentu, dan wajibkan ia menyerahkan ke manusia untuk komplain, negosiasi harga, dan apa pun yang tidak pasti.
   - q: Apakah RPA termasuk AI?
     a: RPA klasik bukan AI. RPA mengikuti aturan yang direkam secara persis dan tidak memahami isi. Istilah intelligent automation biasanya berarti RPA yang digabung dengan komponen AI, seperti pembaca dokumen atau AI agent yang mengambil keputusan.
+share_image: share-one-message-three-replies.png
 draft: false
 ---
 
@@ -49,6 +50,8 @@ Jika Anda ingin memahami dasar AI agent lebih dulu, baca [apa itu agentic AI](/i
 - **AI agent** menggabungkan model bahasa dengan tools dan akses data. AI agent menerima tugas, membaca input apa pun yang masuk, memutuskan apa yang harus dilakukan, memakai ERP, CRM, email, atau WhatsApp Anda, mengecek hasilnya, dan terus bekerja sampai tugas selesai atau seseorang perlu turun tangan. Lihat [entri glosarium agentic AI](/id/artikel/glosarium/agentic-ai/) untuk definisi singkatnya.
 
 Cara termudah mengingatnya: chatbot soal *percakapan*, RPA soal *pengulangan*, dan AI agent soal *pertimbangan dalam batas aturan*.
+
+![Satu pesan pelanggan, tiga balasan yang sangat berbeda. Pelanggan bertanya di WhatsApp apakah pesanan SO-5120 sudah dikirim, karena gudangnya tutup hari Sabtu. Chatbot mengirim balasan umum yang mengarahkan ke halaman lacak pesanan, sehingga pelanggan masih menunggu. RPA tidak membalas sama sekali, karena RPA hanya menjalankan langkah yang direkam di layar ekspor pesanan dan tidak bisa membaca pesan chat, sehingga pesan baru ditangani orang belakangan. AI agent mengecek SO-5120 di ERP lalu membalas bahwa pesanan sudah dikirim kemarin dan tiba hari Kamis, dalam sekitar satu menit. Contoh skenario: AI agent tetap read-only dan menyerahkan komplain serta pertanyaan harga ke manusia.](one-message-three-replies.svg)
 
 ## Bagaimana perbandingan chatbot, RPA, dan AI agent?
 
@@ -100,6 +103,8 @@ Jawaban yang bersumber dari data Anda sendiri biasanya memakai [retrieval-augmen
 5. **Apakah tugasnya jarang terjadi, atau aturannya mustahil dituliskan?** Jangan diotomasi dulu. Biarkan tetap di tangan orang, dan paling jauh biarkan AI agent membantu mengumpulkan informasinya.
 
 Tes cepatnya begini: jika seluruh proses bisa Anda gambar sebagai satu garis lurus tanpa "tergantung", RPA atau integrasi sederhana sudah cukup. Jika tim Anda menyebut "tergantung" lebih dari sekali, itu wilayah AI agent.
+
+![Tugas ini butuh alat yang mana? Chatbot: cukup butuh jawaban, misalnya jam kantor saat Lebaran, kebijakan retur, atau formulir mana yang diisi untuk penawaran harga, dan tidak bisa menangani apa pun yang butuh data live. RPA: langkah dan format yang sama setiap kali, misalnya mengunduh laporan yang sama dari portal bank setiap pagi atau menyalin kolom yang sama antarsistem, dan rusak saat supplier mengubah tata letak invoice atau portal memindahkan tombol. AI agent: inputnya bervariasi dan butuh pertimbangan, misalnya invoice supplier dengan berbagai format, pelanggan yang menanyakan posisi pesanan di WhatsApp, atau setiap prospek yang perlu dikualifikasi dan di-follow-up, sementara refund di atas batas tetap disetujui manusia. Tes "tergantung": satu garis lurus berarti RPA atau integrasi sederhana, beberapa cabang berarti AI agent dengan batas yang Anda tentukan.](which-tool-for-which-task.svg)
 
 ## Bisakah RPA, chatbot, dan AI agent digabungkan?
 

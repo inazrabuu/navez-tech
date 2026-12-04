@@ -25,6 +25,7 @@ faq:
     a: Yes, for questions that can be answered from live data, such as order status, delivery and stock. Keep the agent read-only at first, limit it to defined question types and make it hand over to a person for complaints, negotiations and anything it is unsure about.
   - q: Is RPA a form of AI?
     a: Classic RPA is not AI. It follows recorded rules exactly and does not understand content. "Intelligent automation" usually means RPA combined with AI components, such as document reading or an agent that handles the decisions.
+share_image: share-one-message-three-replies.png
 draft: false
 ---
 
@@ -49,6 +50,8 @@ If you want the basics of agents first, read [what agentic AI is](/insights/what
 - **An AI agent** combines a language model with tools and data access. It receives a task, reads whatever input arrives, decides what to do, uses your ERP, CRM, email or WhatsApp, checks the result and continues until the job is done or a person needs to step in. See the [agentic AI glossary entry](/insights/glossary/agentic-ai/) for a short definition.
 
 The simplest way to remember it: a chatbot is about *conversation*, RPA is about *repetition* and an agent is about *judgment within rules*.
+
+![One customer message, three very different replies. A customer asks on WhatsApp whether order SO-5120 has shipped, because their warehouse closes on Saturday. The chatbot sends a generic reply pointing to the order-tracking page, so the customer is still waiting. RPA sends no reply, because it only runs recorded steps on the order-export screen and cannot read a chat message, so a person picks it up later. The AI agent checks SO-5120 in the ERP and replies that it shipped yesterday and arrives Thursday, in about a minute. Example scenario: the agent stays read-only and hands complaints and price questions to a person.](one-message-three-replies.svg)
 
 ## How do chatbots, RPA and AI agents compare?
 
@@ -100,6 +103,8 @@ Answers grounded in your own data usually rely on [retrieval-augmented generatio
 5. **Does the task happen rarely, or are the rules impossible to write down?** Do not automate it yet. Keep it with a person, and let an agent at most gather the information.
 
 A quick test: if you can draw the whole process as one straight line with no "it depends", RPA or a simple integration is enough. If your team says "it depends" more than once, you are looking at agent territory.
+
+![Which one does this task need? Chatbot: it only needs an answer, such as office hours during Lebaran, the return policy or which form to fill in for a quotation; it breaks on anything that needs live data. RPA: same steps, same format, every time, such as downloading the same bank report every morning or copying the same fields between systems; it breaks when a supplier changes its invoice layout or a portal moves a button. AI agent: the input varies and needs judgment, such as supplier invoices in many layouts, customers asking where their order is on WhatsApp, or qualifying and following up every enquiry; a person approves refunds above the limit. The "it depends" test: one straight line means RPA or a simple integration, several branches mean an AI agent with limits you set.](which-tool-for-which-task.svg)
 
 ## Can you combine RPA, chatbots and AI agents?
 

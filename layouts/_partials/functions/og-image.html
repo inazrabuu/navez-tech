@@ -1,7 +1,8 @@
 {{- /*
   Returns dict {url, width, height, resource} for the page's share image (Open Graph / LinkedIn / X). `resource` is the processed image, unset for the home default.
   Order:
-    1. Page bundle `cover` image, cropped to 1200x630.
+    1. Page bundle `share_image` (social share only, not shown on the page), else `cover`, cropped to 1200x630.
+       Use share_image for a 1200x630 export of a diagram that already appears inline in the article.
     2. Home page: the designed default image (params.ogImage).
     3. Every other page: generated at build time from assets/images/og/base.png
        (logo, accent bar, "navez.tech"), with the page type label and title written on it.
@@ -11,7 +12,7 @@
 */ -}}
 {{- $r := dict "url" (site.Params.ogImage | absURL) "width" 1200 "height" 630 -}}
 {{- $done := false -}}
-{{- with .Params.cover -}}
+{{- with or .Params.share_image .Params.cover -}}
   {{- with $.Resources.Get . -}}
     {{- with .Fill "1200x630 Center jpg q80" -}}
       {{- $r = dict "url" .Permalink "width" .Width "height" .Height "resource" . -}}

@@ -78,6 +78,7 @@ collections:
       - { name: tags, label: Tags, widget: list, required: false, i18n: duplicate }
       - { name: cover, label: Cover image, widget: image, required: false, i18n: duplicate }
       - { name: cover_alt, label: Cover alt text, widget: string, required: false, i18n: true }
+      - { name: share_image, label: Social share image (1200x630, optional; overrides cover on LinkedIn/WhatsApp), widget: image, required: false, i18n: duplicate }
       - &faq
         name: faq
         label: FAQ
