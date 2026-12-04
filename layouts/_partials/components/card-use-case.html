@@ -14,9 +14,10 @@
 {{- $tone := index $tones $p.Params.service | default (index $tones "digital-agency") -}}
 <article class="group relative flex h-full flex-col overflow-hidden rounded-card border border-line bg-white p-6 pt-7 transition-[border-color,box-shadow,transform] duration-200 ease-out hover:border-brand/50 hover:shadow-lg hover:shadow-ink/5 motion-safe:hover:-translate-y-1">
   <span class="absolute inset-x-0 top-0 h-1 {{ $tone.bar }}" aria-hidden="true"></span>
-  <div class="flex items-center gap-3">
+  <div class="flex items-center gap-3 perspective-near">
     {{- with $svc }}
-    <span class="inline-flex size-10 shrink-0 items-center justify-center rounded-control {{ $tone.chip }}" aria-hidden="true">{{ partial "components/icon.html" (dict "name" (.Params.icon | default "layers") "class" "size-5") }}</span>
+    {{- /* Coin flip on card hover: a full turn, so the icon never ends mirrored. Longer than the 200ms default so it reads as a flip, same easing. */}}
+    <span class="inline-flex size-10 shrink-0 items-center justify-center rounded-control {{ $tone.chip }} transition-transform duration-500 ease-out motion-safe:group-hover:rotate-y-360" aria-hidden="true">{{ partial "components/icon.html" (dict "name" (.Params.icon | default "layers") "class" "size-5") }}</span>
     {{- end }}
     <p class="text-sm leading-snug">
       {{- with $svc }}<span class="block font-semibold text-ink">{{ .Title }}</span>{{ end -}}
