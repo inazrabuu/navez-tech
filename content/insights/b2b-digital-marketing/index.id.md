@@ -26,6 +26,7 @@ faq:
   - q: Bagaimana cara mengukur apakah marketing B2B berhasil?
     a: Pantau jumlah prospek berkualitas, biaya per prospek berkualitas, waktu sampai balasan pertama, rasio prospek menjadi pertemuan, dan nilai pipeline per sumber. Trafik dan likes memang sinyal yang berguna, tetapi tidak membayar tagihan.
 draft: false
+share_image: share-b2b-pipeline-leaks.png
 ---
 
 Banyak perusahaan B2B di Indonesia sudah punya website, menjalankan beberapa iklan, dan rutin posting di LinkedIn, tetapi sebagian besar bisnis baru tetap datang dari referensi. Masalahnya jarang ada di satu channel. Masalahnya, bagian-bagian itu tidak bekerja sebagai satu pipeline: website tidak menjawab pertanyaan pembeli, permintaan yang masuk menumpuk di inbox seseorang, dan tidak ada yang melakukan follow-up dengan cepat. **Digital marketing B2B** yang benar-benar menghasilkan klien menghubungkan tahap menarik, mengonversi, dan follow-up menjadi satu sistem. Panduan ini menunjukkan cara membangun pipeline tersebut, channel mana yang efektif, cara mengukurnya, dan cara memilih agensi digital marketing B2B.

@@ -26,6 +26,7 @@ faq:
   - q: Apa yang diwajibkan UU PDP terkait keamanan kami?
     a: Undang-Undang Pelindungan Data Pribadi mewajibkan langkah teknis dan organisasi yang memadai untuk melindungi data pribadi, serta pemberitahuan ketika terjadi kebocoran data. Dalam praktiknya, itu berarti kontrol akses, enkripsi, backup, logging, rencana respons kebocoran data, dan mengetahui di mana data pribadi disimpan. Pastikan interpretasi hukumnya dengan penasihat hukum Anda.
 draft: false
+share_image: share-security-basics-first.png
 ---
 
 Perusahaan menengah adalah sasaran yang menarik: mereka menyimpan data pelanggan dan keuangan yang berharga, tetapi jarang punya tim keamanan penuh waktu. Phishing, ransomware, password yang bocor, dan akun cloud yang salah konfigurasi menimpa mereka sesering perusahaan besar. **Layanan keamanan siber terkelola** memberi Anda keahlian keamanan tanpa harus merekrut satu tim utuh. Panduan keamanan siber perusahaan ini menjelaskan apa saja isi layanan tersebut, apa yang perlu diprioritaskan dulu, bagaimana perbandingan layanan terkelola dengan tim internal, dan cara memilih provider.

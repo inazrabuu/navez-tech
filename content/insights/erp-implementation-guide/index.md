@@ -26,6 +26,7 @@ faq:
   - q: Who should lead the ERP project inside our company?
     a: One internal project owner with real authority and protected time, usually from operations or finance, supported by a key user from each department. Without that person, decisions stall and the team drifts back to old habits.
 draft: false
+share_image: share-erp-patchwork-to-one-system.png
 ---
 
 Most growing companies reach a point where spreadsheets, WhatsApp groups and a basic accounting app can no longer keep up. Stock numbers disagree, month-end takes days and only one person understands the key files. **ERP implementation** is how you move from that patchwork to one system the whole company trusts. This guide covers the process, realistic timelines, how to choose a platform and a partner, and the mistakes that make ERP projects fail.

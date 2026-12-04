@@ -26,6 +26,7 @@ faq:
   - q: What does UU PDP require from our security?
     a: Indonesia's Personal Data Protection Law requires appropriate technical and organisational measures to protect personal data, and notification when a breach happens. In practice that means access control, encryption, backups, logging, a breach response plan and knowing where personal data is stored. Confirm legal interpretations with your legal adviser.
 draft: false
+share_image: share-security-basics-first.png
 ---
 
 Mid-sized companies are attractive targets: they hold valuable customer and financial data, but rarely have a full-time security team. Phishing, ransomware, leaked passwords and misconfigured cloud accounts hit them as often as large enterprises. **Managed cybersecurity services** give you security expertise without hiring a whole team. This guide explains what those services include, what to prioritise first, how managed compares with in-house security, and how to choose a provider.

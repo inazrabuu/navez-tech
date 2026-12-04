@@ -26,6 +26,7 @@ faq:
   - q: Siapa yang sebaiknya memimpin proyek ERP di perusahaan kami?
     a: Satu penanggung jawab proyek internal yang punya wewenang nyata dan waktu yang benar-benar disisihkan, biasanya dari operasional atau keuangan, dibantu satu key user dari setiap departemen. Tanpa orang ini, keputusan tertunda dan tim kembali ke kebiasaan lama.
 draft: false
+share_image: share-erp-patchwork-to-one-system.png
 ---
 
 Sebagian besar perusahaan yang sedang bertumbuh sampai pada titik di mana spreadsheet, grup WhatsApp, dan aplikasi akuntansi sederhana tidak lagi bisa mengimbangi. Angka stok tidak cocok, tutup buku akhir bulan makan waktu berhari-hari, dan hanya satu orang yang paham file-file pentingnya. **Implementasi ERP** adalah cara Anda pindah dari tambal sulam itu ke satu sistem yang dipercaya seluruh perusahaan. Panduan implementasi ERP ini membahas prosesnya, durasi yang realistis, cara memilih platform dan partner, serta kesalahan yang membuat proyek ERP gagal.

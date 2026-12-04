@@ -26,6 +26,7 @@ faq:
   - q: How do we measure if B2B marketing is working?
     a: Track qualified enquiries, cost per qualified enquiry, time to first reply, enquiry-to-meeting rate and pipeline value by source. Traffic and likes are useful signals, but they don't pay the bills.
 draft: false
+share_image: share-b2b-pipeline-leaks.png
 ---
 
 Many B2B companies in Indonesia have a website, run some ads and post on LinkedIn, yet most new business still comes from referrals. The problem is rarely one channel. It's that the pieces don't work as one pipeline: the website doesn't answer buyers' questions, enquiries land in someone's inbox, and nobody follows up quickly. **B2B digital marketing** that actually converts connects attraction, conversion and follow-up into one system. This guide shows how to build that pipeline, which channels work, how to measure it, and how to choose a B2B digital marketing agency.

@@ -26,6 +26,7 @@ faq:
   - q: Apa bedanya agentic AI dan AI agent?
     a: Agentic AI adalah pendekatannya (AI yang merencanakan dan bertindak untuk mencapai tujuan). AI agent adalah satu wujud kerjanya, dibangun untuk tugas tertentu seperti mencocokkan invoice atau menindaklanjuti lead.
 draft: false
+share_image: share-how-ai-agents-get-work-done.png
 ---
 
 Sebagian besar perusahaan sudah pernah mencoba AI, biasanya berupa jendela chat yang menjawab pertanyaan. Itu berguna, tetapi pekerjaan sebenarnya tetap jatuh ke tim Anda. **Agentic AI untuk bisnis** adalah langkah berikutnya: AI agent yang menyelesaikan tugas di dalam sistem Anda, dengan batasan yang jelas dan seseorang yang tetap memegang kendali. Panduan ini membahas di mana AI agent untuk perusahaan memberi nilai nyata, hasil apa yang bisa diharapkan, dan cara menerapkan AI agent pertama Anda tanpa menciptakan risiko baru.

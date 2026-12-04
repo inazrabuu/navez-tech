@@ -26,6 +26,7 @@ faq:
   - q: What is the difference between agentic AI and an AI agent?
     a: Agentic AI is the approach (AI that plans and acts toward a goal). An AI agent is one working instance of it, built for a specific job such as matching invoices or following up leads.
 draft: false
+share_image: share-how-ai-agents-get-work-done.png
 ---
 
 Most companies have tried AI by now, usually as a chat window that answers questions. Useful, but the actual work still lands on your team. **Agentic AI for business** is the next step: AI agents that finish tasks inside your systems, with clear limits and a person in charge. This guide covers where agents create real value, what results to expect, and how to implement your first one without creating new risks.
