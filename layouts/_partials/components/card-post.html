@@ -1,23 +1,39 @@
 {{- /*
-  Insight (blog post) card.
+  Insight (blog post) card. Every card has an image: cover → first diagram in the article → generated share image
+  (functions/card-image.html). Covers are cropped to 16:9, diagrams and share images are shown whole.
   Params (dict):
-    page Page  post
-    headingLevel int  default 3
+    page         Page  post
+    headingLevel int   default 3
+    featured     bool  wide layout (image beside the text, larger title, longer summary); top of /insights/ page 1
 */ -}}
 {{- $p := .page -}}
 {{- $lvl := or .headingLevel 3 -}}
-<article class="group relative flex h-full flex-col overflow-hidden rounded-card border border-line bg-white transition-[border-color,box-shadow,transform] duration-200 ease-out hover:border-brand/50 hover:shadow-lg hover:shadow-ink/5 motion-safe:hover:-translate-y-1">
-  {{- with $p.Params.cover }}{{ with $p.Resources.Get . }}
-  {{ partial "components/image.html" (dict "image" . "alt" "" "sizes" "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw" "ratio" "16x9" "class" "aspect-video w-full object-cover") }}
-  {{- end }}{{ end }}
-  <div class="flex flex-1 flex-col p-6">
-    <p class="text-sm text-ink-soft">
-      {{- with $p.Params.category }}<span class="font-semibold text-brand">{{ partial "functions/label.html" . }}</span> · {{ end -}}
-      <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date | time.Format ":date_medium" }}</time>
-    </p>
-    <h{{ $lvl }} class="mt-2 text-lg">
+{{- $featured := .featured -}}
+{{- $img := partial "functions/card-image.html" $p -}}
+{{- $author := false }}{{ with $p.Params.author }}{{ $author = site.GetPage (printf "/authors/%s" .) }}{{ end -}}
+<article class="group relative flex h-full flex-col overflow-hidden rounded-card border border-line bg-white transition-[border-color,box-shadow,transform] duration-200 ease-out hover:border-brand/50 hover:shadow-lg hover:shadow-ink/5 motion-safe:hover:-translate-y-1{{ if $featured }} md:grid md:grid-cols-2{{ end }}">
+  {{- with $img }}
+  {{- $fit := cond (eq .kind "cover") "cover" "contain" }}
+  <div class="overflow-hidden border-b border-line {{ cond (eq .kind "generated") "bg-ink" "bg-surface" }}{{ if $featured }} md:flex md:items-center md:border-r md:border-b-0{{ end }}">
+    {{ partial "components/card-media.html" (dict
+      "image" .image
+      "fit" $fit
+      "sizes" (cond $featured "(min-width: 768px) 50vw, 100vw" "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw")
+      "class" (printf "transition-transform duration-200 ease-out motion-safe:group-hover:scale-[1.02]%s" (cond (and $featured (eq $fit "cover")) " md:aspect-auto md:h-full" ""))
+      "eager" $featured) }}
+  </div>
+  {{- end }}
+  <div class="flex flex-1 flex-col p-6{{ if $featured }} md:justify-center md:p-10{{ end }}">
+    {{- with $p.Params.category }}<p class="text-sm font-semibold text-brand">{{ partial "functions/label.html" . }}</p>{{ end }}
+    <h{{ $lvl }} class="mt-2 {{ if $featured }}text-2xl md:text-3xl{{ else }}text-lg{{ end }}">
       <a href="{{ $p.RelPermalink }}" class="after:absolute after:inset-0 after:rounded-card focus-visible:outline-none group-has-[:focus-visible]:underline">{{ $p.Title }}</a>
     </h{{ $lvl }}>
-    <p class="mt-2 flex-1 text-ink-soft">{{ or $p.Description ($p.Params.answer_summary | plainify | truncate 150) }}</p>
+    <p class="mt-3 flex-1 text-ink-soft{{ if $featured }} line-clamp-4 md:line-clamp-none md:flex-none md:text-lg{{ end }}">
+      {{- if $featured }}{{ or ($p.Params.answer_summary | plainify | truncate 260) $p.Description }}{{ else }}{{ or $p.Description ($p.Params.answer_summary | plainify | truncate 150) }}{{ end -}}
+    </p>
+    <p class="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-ink-soft{{ if $featured }} md:mt-8{{ end }}">
+      {{- with $author }}<span class="inline-flex items-center gap-2.5">{{ partial "components/avatar.html" (dict "page" . "size" 28) }}<span class="font-medium whitespace-nowrap text-ink">{{ .Params.name | default .Title }}</span></span>{{ end }}
+      <span class="whitespace-nowrap"><time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date | time.Format ":date_medium" }}</time> · {{ i18n "reading_time" $p.ReadingTime }}</span>
+    </p>
   </div>
 </article>

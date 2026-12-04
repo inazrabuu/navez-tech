@@ -5,10 +5,23 @@
 */ -}}
 {{- $p := .page -}}
 {{- $svc := partial "functions/service-page.html" $p.Params.service -}}
-<article class="group relative flex h-full flex-col rounded-card border border-line bg-white p-6 transition-[border-color,box-shadow,transform] duration-200 ease-out hover:border-brand/50 hover:shadow-lg hover:shadow-ink/5 motion-safe:hover:-translate-y-1">
-  <div class="flex flex-wrap gap-2">
-    {{- with $svc }}{{ partial "components/badge.html" (dict "label" .Title "tone" "brand") }}{{ end }}
-    {{- with $p.Params.industry }}{{ partial "components/badge.html" (dict "label" (partial "functions/label.html" .)) }}{{ end }}
+{{- /* One colour per service so the grid reads as four groups. Full class strings so Tailwind sees them. */ -}}
+{{- $tones := dict
+  "digital-agency"       (dict "bar" "bg-brand"      "chip" "bg-brand/10 text-brand")
+  "erp-business-systems" (dict "bar" "bg-signal"     "chip" "bg-signal/10 text-signal")
+  "agentic-ai"           (dict "bar" "bg-brand-soft" "chip" "bg-brand-soft/15 text-brand-deep")
+  "cybersecurity"        (dict "bar" "bg-ink"        "chip" "bg-ink/10 text-ink") -}}
+{{- $tone := index $tones $p.Params.service | default (index $tones "digital-agency") -}}
+<article class="group relative flex h-full flex-col overflow-hidden rounded-card border border-line bg-white p-6 pt-7 transition-[border-color,box-shadow,transform] duration-200 ease-out hover:border-brand/50 hover:shadow-lg hover:shadow-ink/5 motion-safe:hover:-translate-y-1">
+  <span class="absolute inset-x-0 top-0 h-1 {{ $tone.bar }}" aria-hidden="true"></span>
+  <div class="flex items-center gap-3">
+    {{- with $svc }}
+    <span class="inline-flex size-10 shrink-0 items-center justify-center rounded-control {{ $tone.chip }}" aria-hidden="true">{{ partial "components/icon.html" (dict "name" (.Params.icon | default "layers") "class" "size-5") }}</span>
+    {{- end }}
+    <p class="text-sm leading-snug">
+      {{- with $svc }}<span class="block font-semibold text-ink">{{ .Title }}</span>{{ end -}}
+      {{- with $p.Params.industry }}<span class="block text-ink-soft">{{ partial "functions/label.html" . }}</span>{{ end -}}
+    </p>
   </div>
   <h3 class="mt-4 text-lg">
     <a href="{{ $p.RelPermalink }}" class="after:absolute after:inset-0 after:rounded-card focus-visible:outline-none group-has-[:focus-visible]:underline">{{ $p.Title }}</a>

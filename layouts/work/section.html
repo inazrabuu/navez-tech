@@ -3,7 +3,7 @@
 <div class="mx-auto max-w-site px-4 py-10 sm:px-6 md:py-10 lg:px-8">
   {{- with .Pages.ByWeight }}
   <ul class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-    {{- range . }}<li>{{ partial "components/card-work.html" (dict "page" .) }}</li>{{ end }}
+    {{- range . }}<li>{{ partial "components/card-work.html" (dict "page" . "headingLevel" 2) }}</li>{{ end }}
   </ul>
   {{- else }}
   <div class="max-w-2xl rounded-card border border-dashed border-line p-8">

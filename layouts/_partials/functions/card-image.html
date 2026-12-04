@@ -1,0 +1,18 @@
+{{- /*
+  Picks the visual for a content card. Context: Page.
+  Returns dict {image Resource, kind string} or nil. kind:
+    "cover"     front matter `cover` (page bundle image)
+    "diagram"   the first image used in the article body (e.g. a diagram SVG in the bundle)
+    "generated" the page's branded share image (functions/og-image.html), so no card is ever blank
+*/ -}}
+{{- $r := false -}}
+{{- with .Params.cover }}{{ with $.Resources.Get . }}{{ $r = dict "image" . "kind" "cover" }}{{ end }}{{ end -}}
+{{- if not $r -}}
+  {{- with findRESubmatch `!\[[^\]]*\]\(([^)\s]+)\)` .RawContent 1 -}}
+    {{- with $.Resources.Get (index (index . 0) 1) }}{{ $r = dict "image" . "kind" "diagram" }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $r -}}
+  {{- with (partial "functions/og-image.html" .).resource }}{{ $r = dict "image" . "kind" "generated" }}{{ end -}}
+{{- end -}}
+{{- return $r -}}

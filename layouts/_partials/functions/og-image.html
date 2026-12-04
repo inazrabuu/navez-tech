@@ -1,5 +1,5 @@
 {{- /*
-  Returns dict {url, width, height} for the page's share image (Open Graph / LinkedIn / X).
+  Returns dict {url, width, height, resource} for the page's share image (Open Graph / LinkedIn / X). `resource` is the processed image, unset for the home default.
   Order:
     1. Page bundle `cover` image, cropped to 1200x630.
     2. Home page: the designed default image (params.ogImage).
@@ -14,7 +14,7 @@
 {{- with .Params.cover -}}
   {{- with $.Resources.Get . -}}
     {{- with .Fill "1200x630 Center jpg q80" -}}
-      {{- $r = dict "url" .Permalink "width" .Width "height" .Height -}}
+      {{- $r = dict "url" .Permalink "width" .Width "height" .Height "resource" . -}}
       {{- $done = true -}}
     {{- end -}}
   {{- end -}}
@@ -44,7 +44,7 @@
     {{- end -}}
     {{- with $base | images.Filter $filters -}}
       {{- with .Process "jpg q85" -}}
-        {{- $r = dict "url" .Permalink "width" .Width "height" .Height -}}
+        {{- $r = dict "url" .Permalink "width" .Width "height" .Height "resource" . -}}
       {{- end -}}
     {{- end -}}
   {{- end -}}

@@ -12,8 +12,14 @@
       <button type="submit" class="inline-flex min-h-11 min-w-11 items-center justify-center rounded-control bg-ink px-3 text-white hover:bg-brand-deep" aria-label="{{ i18n "search" }}">{{ partial "components/icon.html" (dict "name" "search") }}</button>
     </form>
   </div>
-  <ul class="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-    {{- range $paginator.Pages }}
+  {{- $list := $paginator.Pages }}{{ $hasFeatured := false -}}
+  {{- /* Page 1 leads with the newest article as a wide featured card. */ -}}
+  {{- if and (eq $paginator.PageNumber 1) (gt (len $list) 1) }}
+  <div class="mt-10">{{ partial "components/card-post.html" (dict "page" (index $list 0) "headingLevel" 2 "featured" true) }}</div>
+  {{- $list = after 1 $list }}{{ $hasFeatured = true -}}
+  {{- end }}
+  <ul class="{{ if $hasFeatured }}mt-4{{ else }}mt-10{{ end }} grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+    {{- range $list }}
     <li>{{ partial "components/card-post.html" (dict "page" . "headingLevel" 2) }}</li>
     {{- end }}
   </ul>

@@ -58,6 +58,7 @@ Company details on the site: PT. Navez Karsa Labs, Jl. Kalibata Selatan 1A No. 1
 | 2026-11-25–27 | Indonesian tone: friendly, conversational, "Anda", no semicolons ("Ngobrol yuk", "Cara kerja kami", "satu partner", "Yuk, rancang sistem berikutnya bersama kami") | Owner feedback: first translation read too formal. |
 | 2026-11-29 | Animation: no GSAP/Motion/Lenis; CSS-first micro-interactions and state transitions, ~0.6 KB JS total | GSAP alone would exceed the 50 KB JS budget and isn't open source; Lenis hurts scrolling on low-end Android and clashes with dialogs/embeds; fade-up reveals risk LCP. Like-for-like Lighthouse showed zero cost. |
 | 2026-11-29 | Featured case study stays manually chosen (no rotation) | Owner prefers to switch it by hand (`featured` + `weight` in the CMS). |
+| 2026-12-04 | Card visuals: insight cards always show an image (cover → first diagram in the article → generated share image), plus author, date and reading time; newest post featured wide on /insights/ page 1; case-study cards without a cover lead with the headline metric on a dark panel; use-case cards get a per-service colour strip and icon. No stock imagery | Owner found /insights/, /work/ and /use-cases/ bland and template-like. Diagrams and share images are shown whole (never cropped) so their text stays readable. |
 
 ## Next steps
 
