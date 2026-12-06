@@ -1,0 +1,13 @@
+{{- /*
+  Returns the colour classes for a service, so its cards read as one group across the site.
+  Keys: bar (accent strip), chip (icon background + colour), border (hover border).
+  Full class strings so Tailwind sees them. Unknown slugs fall back to digital-agency.
+  Context: string service slug (e.g. "agentic-ai").
+*/ -}}
+{{- $tones := dict
+  "digital-agency"       (dict "bar" "bg-brand"      "chip" "bg-brand/10 text-brand"           "border" "hover:border-brand/50")
+  "erp-business-systems" (dict "bar" "bg-signal"     "chip" "bg-signal/10 text-signal"         "border" "hover:border-signal/60")
+  "agentic-ai"           (dict "bar" "bg-brand-soft" "chip" "bg-brand-soft/15 text-brand-deep" "border" "hover:border-brand-soft/70")
+  "cybersecurity"        (dict "bar" "bg-ink"        "chip" "bg-ink/10 text-ink"               "border" "hover:border-ink/40") -}}
+{{- $r := index $tones . | default (index $tones "digital-agency") -}}
+{{- return $r -}}

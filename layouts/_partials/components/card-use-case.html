@@ -5,13 +5,8 @@
 */ -}}
 {{- $p := .page -}}
 {{- $svc := partial "functions/service-page.html" $p.Params.service -}}
-{{- /* One colour per service so the grid reads as four groups. Full class strings so Tailwind sees them. */ -}}
-{{- $tones := dict
-  "digital-agency"       (dict "bar" "bg-brand"      "chip" "bg-brand/10 text-brand")
-  "erp-business-systems" (dict "bar" "bg-signal"     "chip" "bg-signal/10 text-signal")
-  "agentic-ai"           (dict "bar" "bg-brand-soft" "chip" "bg-brand-soft/15 text-brand-deep")
-  "cybersecurity"        (dict "bar" "bg-ink"        "chip" "bg-ink/10 text-ink") -}}
-{{- $tone := index $tones $p.Params.service | default (index $tones "digital-agency") -}}
+{{- /* One colour per service so the grid reads as four groups. */ -}}
+{{- $tone := partial "functions/service-tone.html" $p.Params.service -}}
 <article class="group relative flex h-full flex-col overflow-hidden rounded-card border border-line bg-white p-6 pt-7 transition-[border-color,box-shadow,transform] duration-200 ease-out hover:border-brand/50 hover:shadow-lg hover:shadow-ink/5 motion-safe:hover:-translate-y-1">
   <span class="absolute inset-x-0 top-0 h-1 {{ $tone.bar }}" aria-hidden="true"></span>
   <div class="flex items-center gap-3 perspective-near">
