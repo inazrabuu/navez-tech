@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#55647D"/></marker>
+<marker id="aht" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#13897C"/></marker>
+<marker id="aha" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C97D10"/></marker>
+</defs>
+<rect width="1600" height="900" fill="#EEF2F6"/>
+<text x="80" y="100" font-family="'Plus Jakarta Sans', sans-serif" font-size="46" font-weight="800" fill="#0A1630" text-anchor="start" >The best pitch didn’t win the scorecard</text>
+<text x="80" y="142" font-family="'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="400" fill="#55647D" text-anchor="start" >Score every agency on the same criteria, out of 5. Weight the first four double.</text>
+<rect x="80" y="184" width="1440" height="660" rx="18" fill="#FFFFFF" stroke="#C5CFDC"/>
+<rect x="1210" y="196" width="280" height="636" rx="14" fill="#D6EDE9" opacity="0.55"/>
+<text x="750.0" y="234" font-family="'Plus Jakarta Sans', sans-serif" font-size="20" font-weight="800" fill="#0A1630" text-anchor="middle" >Agency A</text>
+<text x="750.0" y="260" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="600" fill="#55647D" text-anchor="middle" >The polished pitch</text>
+<text x="1050.0" y="234" font-family="'Plus Jakarta Sans', sans-serif" font-size="20" font-weight="800" fill="#0A1630" text-anchor="middle" >Agency B</text>
+<text x="1050.0" y="260" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="600" fill="#55647D" text-anchor="middle" >The ads specialist</text>
+<text x="1350.0" y="234" font-family="'Plus Jakarta Sans', sans-serif" font-size="20" font-weight="800" fill="#13897C" text-anchor="middle" >Agency C</text>
+<text x="1350.0" y="260" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="600" fill="#55647D" text-anchor="middle" >The B2B specialist</text>
+<text x="116" y="234" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="800" fill="#55647D" text-anchor="start" >Criterion</text>
+<text x="500" y="234" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="800" fill="#55647D" text-anchor="middle" >Weight</text>
+<rect x="100" y="272" width="1400" height="48" rx="10" fill="#F7E6C6" opacity="0.7"/>
+<text x="116" y="304" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="700" fill="#C97D10" text-anchor="start" >How good the pitch looked</text>
+<text x="500" y="304" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="600" fill="#C97D10" text-anchor="middle" >not scored</text>
+<polygon points="694.0,286.0 696.7,293.3 704.5,293.6 698.4,298.4 700.5,305.9 694.0,301.6 687.5,305.9 689.6,298.4 683.5,293.6 691.3,293.3" fill="#C97D10"/>
+<polygon points="722.0,286.0 724.7,293.3 732.5,293.6 726.4,298.4 728.5,305.9 722.0,301.6 715.5,305.9 717.6,298.4 711.5,293.6 719.3,293.3" fill="#C97D10"/>
+<polygon points="750.0,286.0 752.7,293.3 760.5,293.6 754.4,298.4 756.5,305.9 750.0,301.6 743.5,305.9 745.6,298.4 739.5,293.6 747.3,293.3" fill="#C97D10"/>
+<polygon points="778.0,286.0 780.7,293.3 788.5,293.6 782.4,298.4 784.5,305.9 778.0,301.6 771.5,305.9 773.6,298.4 767.5,293.6 775.3,293.3" fill="#C97D10"/>
+<polygon points="806.0,286.0 808.7,293.3 816.5,293.6 810.4,298.4 812.5,305.9 806.0,301.6 799.5,305.9 801.6,298.4 795.5,293.6 803.3,293.3" fill="#C97D10"/>
+<polygon points="994.0,286.0 996.7,293.3 1004.5,293.6 998.4,298.4 1000.5,305.9 994.0,301.6 987.5,305.9 989.6,298.4 983.5,293.6 991.3,293.3" fill="#C97D10"/>
+<polygon points="1022.0,286.0 1024.7,293.3 1032.5,293.6 1026.4,298.4 1028.5,305.9 1022.0,301.6 1015.5,305.9 1017.6,298.4 1011.5,293.6 1019.3,293.3" fill="#C97D10"/>
+<polygon points="1050.0,286.0 1052.7,293.3 1060.5,293.6 1054.4,298.4 1056.5,305.9 1050.0,301.6 1043.5,305.9 1045.6,298.4 1039.5,293.6 1047.3,293.3" fill="#C97D10"/>
+<polygon points="1078.0,286.0 1080.7,293.3 1088.5,293.6 1082.4,298.4 1084.5,305.9 1078.0,301.6 1071.5,305.9 1073.6,298.4 1067.5,293.6 1075.3,293.3" fill="#E7D8BC"/>
+<polygon points="1106.0,286.0 1108.7,293.3 1116.5,293.6 1110.4,298.4 1112.5,305.9 1106.0,301.6 1099.5,305.9 1101.6,298.4 1095.5,293.6 1103.3,293.3" fill="#E7D8BC"/>
+<polygon points="1294.0,286.0 1296.7,293.3 1304.5,293.6 1298.4,298.4 1300.5,305.9 1294.0,301.6 1287.5,305.9 1289.6,298.4 1283.5,293.6 1291.3,293.3" fill="#C97D10"/>
+<polygon points="1322.0,286.0 1324.7,293.3 1332.5,293.6 1326.4,298.4 1328.5,305.9 1322.0,301.6 1315.5,305.9 1317.6,298.4 1311.5,293.6 1319.3,293.3" fill="#C97D10"/>
+<polygon points="1350.0,286.0 1352.7,293.3 1360.5,293.6 1354.4,298.4 1356.5,305.9 1350.0,301.6 1343.5,305.9 1345.6,298.4 1339.5,293.6 1347.3,293.3" fill="#C97D10"/>
+<polygon points="1378.0,286.0 1380.7,293.3 1388.5,293.6 1382.4,298.4 1384.5,305.9 1378.0,301.6 1371.5,305.9 1373.6,298.4 1367.5,293.6 1375.3,293.3" fill="#E7D8BC"/>
+<polygon points="1406.0,286.0 1408.7,293.3 1416.5,293.6 1410.4,298.4 1412.5,305.9 1406.0,301.6 1399.5,305.9 1401.6,298.4 1395.5,293.6 1403.3,293.3" fill="#E7D8BC"/>
+<text x="116" y="374" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="700" fill="#0A1630" text-anchor="start" >Buyer understanding</text>
+<rect x="474" y="356" width="52" height="26" rx="13" fill="#0A1630"/><text x="500" y="374" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle" >×2</text>
+<circle cx="680.0" cy="369" r="8" fill="#0A1630"/>
+<circle cx="704.0" cy="369" r="8" fill="#0A1630"/>
+<circle cx="728.0" cy="369" r="8" fill="#DDE3EB"/>
+<circle cx="752.0" cy="369" r="8" fill="#DDE3EB"/>
+<circle cx="776.0" cy="369" r="8" fill="#DDE3EB"/>
+<text x="812.0" y="375" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#0A1630" text-anchor="start" >2</text>
+<circle cx="980.0" cy="369" r="8" fill="#0A1630"/>
+<circle cx="1004.0" cy="369" r="8" fill="#0A1630"/>
+<circle cx="1028.0" cy="369" r="8" fill="#0A1630"/>
+<circle cx="1052.0" cy="369" r="8" fill="#DDE3EB"/>
+<circle cx="1076.0" cy="369" r="8" fill="#DDE3EB"/>
+<text x="1112.0" y="375" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#0A1630" text-anchor="start" >3</text>
+<circle cx="1280.0" cy="369" r="8" fill="#13897C"/>
+<circle cx="1304.0" cy="369" r="8" fill="#13897C"/>
+<circle cx="1328.0" cy="369" r="8" fill="#13897C"/>
+<circle cx="1352.0" cy="369" r="8" fill="#13897C"/>
+<circle cx="1376.0" cy="369" r="8" fill="#13897C"/>
+<text x="1412.0" y="375" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#13897C" text-anchor="start" >5</text>
+<text x="116" y="422" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="700" fill="#0A1630" text-anchor="start" >Proof with real numbers</text>
+<rect x="474" y="404" width="52" height="26" rx="13" fill="#0A1630"/><text x="500" y="422" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle" >×2</text>
+<circle cx="680.0" cy="417" r="8" fill="#0A1630"/>
+<circle cx="704.0" cy="417" r="8" fill="#0A1630"/>
+<circle cx="728.0" cy="417" r="8" fill="#DDE3EB"/>
+<circle cx="752.0" cy="417" r="8" fill="#DDE3EB"/>
+<circle cx="776.0" cy="417" r="8" fill="#DDE3EB"/>
+<text x="812.0" y="423" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#0A1630" text-anchor="start" >2</text>
+<circle cx="980.0" cy="417" r="8" fill="#0A1630"/>
+<circle cx="1004.0" cy="417" r="8" fill="#0A1630"/>
+<circle cx="1028.0" cy="417" r="8" fill="#0A1630"/>
+<circle cx="1052.0" cy="417" r="8" fill="#DDE3EB"/>
+<circle cx="1076.0" cy="417" r="8" fill="#DDE3EB"/>
+<text x="1112.0" y="423" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#0A1630" text-anchor="start" >3</text>
+<circle cx="1280.0" cy="417" r="8" fill="#13897C"/>
+<circle cx="1304.0" cy="417" r="8" fill="#13897C"/>
+<circle cx="1328.0" cy="417" r="8" fill="#13897C"/>
+<circle cx="1352.0" cy="417" r="8" fill="#13897C"/>
+<circle cx="1376.0" cy="417" r="8" fill="#DDE3EB"/>
+<text x="1412.0" y="423" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#13897C" text-anchor="start" >4</text>
+<text x="116" y="470" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="700" fill="#0A1630" text-anchor="start" >Measures qualified enquiries</text>
+<rect x="474" y="452" width="52" height="26" rx="13" fill="#0A1630"/><text x="500" y="470" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle" >×2</text>
+<circle cx="680.0" cy="465" r="8" fill="#0A1630"/>
+<circle cx="704.0" cy="465" r="8" fill="#DDE3EB"/>
+<circle cx="728.0" cy="465" r="8" fill="#DDE3EB"/>
+<circle cx="752.0" cy="465" r="8" fill="#DDE3EB"/>
+<circle cx="776.0" cy="465" r="8" fill="#DDE3EB"/>
+<text x="812.0" y="471" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#0A1630" text-anchor="start" >1</text>
+<circle cx="980.0" cy="465" r="8" fill="#0A1630"/>
+<circle cx="1004.0" cy="465" r="8" fill="#0A1630"/>
+<circle cx="1028.0" cy="465" r="8" fill="#0A1630"/>
+<circle cx="1052.0" cy="465" r="8" fill="#DDE3EB"/>
+<circle cx="1076.0" cy="465" r="8" fill="#DDE3EB"/>
+<text x="1112.0" y="471" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#0A1630" text-anchor="start" >3</text>
+<circle cx="1280.0" cy="465" r="8" fill="#13897C"/>
+<circle cx="1304.0" cy="465" r="8" fill="#13897C"/>
+<circle cx="1328.0" cy="465" r="8" fill="#13897C"/>
+<circle cx="1352.0" cy="465" r="8" fill="#13897C"/>
+<circle cx="1376.0" cy="465" r="8" fill="#13897C"/>
+<text x="1412.0" y="471" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#13897C" text-anchor="start" >5</text>
+<text x="116" y="518" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="700" fill="#0A1630" text-anchor="start" >Lead flow into the CRM</text>
+<rect x="474" y="500" width="52" height="26" rx="13" fill="#0A1630"/><text x="500" y="518" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle" >×2</text>
+<circle cx="680.0" cy="513" r="8" fill="#0A1630"/>
+<circle cx="704.0" cy="513" r="8" fill="#DDE3EB"/>
+<circle cx="728.0" cy="513" r="8" fill="#DDE3EB"/>
+<circle cx="752.0" cy="513" r="8" fill="#DDE3EB"/>
+<circle cx="776.0" cy="513" r="8" fill="#DDE3EB"/>
+<text x="812.0" y="519" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#0A1630" text-anchor="start" >1</text>
+<circle cx="980.0" cy="513" r="8" fill="#0A1630"/>
+<circle cx="1004.0" cy="513" r="8" fill="#0A1630"/>
+<circle cx="1028.0" cy="513" r="8" fill="#DDE3EB"/>
+<circle cx="1052.0" cy="513" r="8" fill="#DDE3EB"/>
+<circle cx="1076.0" cy="513" r="8" fill="#DDE3EB"/>
+<text x="1112.0" y="519" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#0A1630" text-anchor="start" >2</text>
+<circle cx="1280.0" cy="513" r="8" fill="#13897C"/>
+<circle cx="1304.0" cy="513" r="8" fill="#13897C"/>
+<circle cx="1328.0" cy="513" r="8" fill="#13897C"/>
+<circle cx="1352.0" cy="513" r="8" fill="#13897C"/>
+<circle cx="1376.0" cy="513" r="8" fill="#13897C"/>
+<text x="1412.0" y="519" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#13897C" text-anchor="start" >5</text>
+<line x1="100" y1="540" x2="1500" y2="540" stroke="#C5CFDC" stroke-dasharray="4 5"/>
+<text x="116" y="566" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="500" fill="#0A1630" text-anchor="start" >We own every account</text>
+<rect x="474" y="548" width="52" height="26" rx="13" fill="#DDE3EB"/><text x="500" y="566" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="800" fill="#55647D" text-anchor="middle" >×1</text>
+<circle cx="680.0" cy="561" r="8" fill="#0A1630"/>
+<circle cx="704.0" cy="561" r="8" fill="#0A1630"/>
+<circle cx="728.0" cy="561" r="8" fill="#0A1630"/>
+<circle cx="752.0" cy="561" r="8" fill="#DDE3EB"/>
+<circle cx="776.0" cy="561" r="8" fill="#DDE3EB"/>
+<text x="812.0" y="567" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#0A1630" text-anchor="start" >3</text>
+<circle cx="980.0" cy="561" r="8" fill="#0A1630"/>
+<circle cx="1004.0" cy="561" r="8" fill="#0A1630"/>
+<circle cx="1028.0" cy="561" r="8" fill="#DDE3EB"/>
+<circle cx="1052.0" cy="561" r="8" fill="#DDE3EB"/>
+<circle cx="1076.0" cy="561" r="8" fill="#DDE3EB"/>
+<text x="1112.0" y="567" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#0A1630" text-anchor="start" >2</text>
+<circle cx="1280.0" cy="561" r="8" fill="#13897C"/>
+<circle cx="1304.0" cy="561" r="8" fill="#13897C"/>
+<circle cx="1328.0" cy="561" r="8" fill="#13897C"/>
+<circle cx="1352.0" cy="561" r="8" fill="#13897C"/>
+<circle cx="1376.0" cy="561" r="8" fill="#13897C"/>
+<text x="1412.0" y="567" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#13897C" text-anchor="start" >5</text>
+<text x="116" y="614" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="500" fill="#0A1630" text-anchor="start" >Speed, SEO, both languages</text>
+<rect x="474" y="596" width="52" height="26" rx="13" fill="#DDE3EB"/><text x="500" y="614" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="800" fill="#55647D" text-anchor="middle" >×1</text>
+<circle cx="680.0" cy="609" r="8" fill="#0A1630"/>
+<circle cx="704.0" cy="609" r="8" fill="#0A1630"/>
+<circle cx="728.0" cy="609" r="8" fill="#0A1630"/>
+<circle cx="752.0" cy="609" r="8" fill="#0A1630"/>
+<circle cx="776.0" cy="609" r="8" fill="#DDE3EB"/>
+<text x="812.0" y="615" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#0A1630" text-anchor="start" >4</text>
+<circle cx="980.0" cy="609" r="8" fill="#0A1630"/>
+<circle cx="1004.0" cy="609" r="8" fill="#0A1630"/>
+<circle cx="1028.0" cy="609" r="8" fill="#0A1630"/>
+<circle cx="1052.0" cy="609" r="8" fill="#DDE3EB"/>
+<circle cx="1076.0" cy="609" r="8" fill="#DDE3EB"/>
+<text x="1112.0" y="615" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#0A1630" text-anchor="start" >3</text>
+<circle cx="1280.0" cy="609" r="8" fill="#13897C"/>
+<circle cx="1304.0" cy="609" r="8" fill="#13897C"/>
+<circle cx="1328.0" cy="609" r="8" fill="#13897C"/>
+<circle cx="1352.0" cy="609" r="8" fill="#13897C"/>
+<circle cx="1376.0" cy="609" r="8" fill="#DDE3EB"/>
+<text x="1412.0" y="615" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#13897C" text-anchor="start" >4</text>
+<text x="116" y="662" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="500" fill="#0A1630" text-anchor="start" >Named people on the work</text>
+<rect x="474" y="644" width="52" height="26" rx="13" fill="#DDE3EB"/><text x="500" y="662" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="800" fill="#55647D" text-anchor="middle" >×1</text>
+<circle cx="680.0" cy="657" r="8" fill="#0A1630"/>
+<circle cx="704.0" cy="657" r="8" fill="#0A1630"/>
+<circle cx="728.0" cy="657" r="8" fill="#0A1630"/>
+<circle cx="752.0" cy="657" r="8" fill="#DDE3EB"/>
+<circle cx="776.0" cy="657" r="8" fill="#DDE3EB"/>
+<text x="812.0" y="663" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#0A1630" text-anchor="start" >3</text>
+<circle cx="980.0" cy="657" r="8" fill="#0A1630"/>
+<circle cx="1004.0" cy="657" r="8" fill="#0A1630"/>
+<circle cx="1028.0" cy="657" r="8" fill="#0A1630"/>
+<circle cx="1052.0" cy="657" r="8" fill="#DDE3EB"/>
+<circle cx="1076.0" cy="657" r="8" fill="#DDE3EB"/>
+<text x="1112.0" y="663" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#0A1630" text-anchor="start" >3</text>
+<circle cx="1280.0" cy="657" r="8" fill="#13897C"/>
+<circle cx="1304.0" cy="657" r="8" fill="#13897C"/>
+<circle cx="1328.0" cy="657" r="8" fill="#13897C"/>
+<circle cx="1352.0" cy="657" r="8" fill="#13897C"/>
+<circle cx="1376.0" cy="657" r="8" fill="#DDE3EB"/>
+<text x="1412.0" y="663" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#13897C" text-anchor="start" >4</text>
+<text x="116" y="710" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="500" fill="#0A1630" text-anchor="start" >Clear scope and exclusions</text>
+<rect x="474" y="692" width="52" height="26" rx="13" fill="#DDE3EB"/><text x="500" y="710" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="800" fill="#55647D" text-anchor="middle" >×1</text>
+<circle cx="680.0" cy="705" r="8" fill="#0A1630"/>
+<circle cx="704.0" cy="705" r="8" fill="#0A1630"/>
+<circle cx="728.0" cy="705" r="8" fill="#0A1630"/>
+<circle cx="752.0" cy="705" r="8" fill="#DDE3EB"/>
+<circle cx="776.0" cy="705" r="8" fill="#DDE3EB"/>
+<text x="812.0" y="711" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#0A1630" text-anchor="start" >3</text>
+<circle cx="980.0" cy="705" r="8" fill="#0A1630"/>
+<circle cx="1004.0" cy="705" r="8" fill="#0A1630"/>
+<circle cx="1028.0" cy="705" r="8" fill="#0A1630"/>
+<circle cx="1052.0" cy="705" r="8" fill="#0A1630"/>
+<circle cx="1076.0" cy="705" r="8" fill="#DDE3EB"/>
+<text x="1112.0" y="711" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#0A1630" text-anchor="start" >4</text>
+<circle cx="1280.0" cy="705" r="8" fill="#13897C"/>
+<circle cx="1304.0" cy="705" r="8" fill="#13897C"/>
+<circle cx="1328.0" cy="705" r="8" fill="#13897C"/>
+<circle cx="1352.0" cy="705" r="8" fill="#13897C"/>
+<circle cx="1376.0" cy="705" r="8" fill="#DDE3EB"/>
+<text x="1412.0" y="711" font-family="'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="800" fill="#13897C" text-anchor="start" >4</text>
+<line x1="100" y1="740" x2="1500" y2="740" stroke="#0A1630" stroke-width="2"/>
+<text x="116" y="784" font-family="'Plus Jakarta Sans', sans-serif" font-size="20" font-weight="800" fill="#0A1630" text-anchor="start" >Weighted total</text>
+<text x="116" y="810" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="500" fill="#55647D" text-anchor="start" >out of 60</text>
+<text x="750.0" y="798" font-family="'Plus Jakarta Sans', sans-serif" font-size="44" font-weight="800" fill="#0A1630" text-anchor="middle" >25</text>
+<rect x="650.0" y="814" width="200" height="8" rx="4" fill="#DDE3EB"/><rect x="650.0" y="814" width="83.3" height="8" rx="4" fill="#0A1630"/>
+<text x="1050.0" y="798" font-family="'Plus Jakarta Sans', sans-serif" font-size="44" font-weight="800" fill="#0A1630" text-anchor="middle" >34</text>
+<rect x="950.0" y="814" width="200" height="8" rx="4" fill="#DDE3EB"/><rect x="950.0" y="814" width="113.3" height="8" rx="4" fill="#0A1630"/>
+<text x="1350.0" y="798" font-family="'Plus Jakarta Sans', sans-serif" font-size="44" font-weight="800" fill="#13897C" text-anchor="middle" >55</text>
+<rect x="1250.0" y="814" width="200" height="8" rx="4" fill="#DDE3EB"/><rect x="1250.0" y="814" width="183.3" height="8" rx="4" fill="#13897C"/>
+<text x="80" y="872" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="400" fill="#55647D" text-anchor="start" >Example scores for illustration. Criteria from the scorecard in this article.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyOTIwYjdjNi02N2JiLTQ1YTMtYjZkOC0yZGZiYThkNzMwNzUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaDbpzrYK9VmhWHmUNcxII5oAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4M2JmOGE4Yi1iMGMwLTQxZGItOTJkZC0xM2ZjNDM3N2Y2ZjRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoz1mXAD41m72BDyI+MPT1owAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgggh0iRP0kbYIQqKcHF2HYT9U9bms18eyTItqik5e03eukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaBS03BdOD6naeoNfwG95S2AAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILJc95e1B+Dq6ca++6OBQjplqyoOaae7U15PZou5uGFiZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GU2OZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjI5MjBiN2M2LTY3YmItNDVhMy1iNmQ4LTJkZmJhOGQ3MzA3NS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmJkZjMwMmNlLThhZmYtNDBkMi1iZTk5LTdjYTI3ZmRkZDY5MnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCCHSJE/SRtghCopwcXYdhP1T1uazXx7JMi2qKTl7Td66JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggEM6LjBbFs2LSEsQoip0Fpq6UK2DdOwVfu05PLBJRrkOiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggoF5zqMajP7km3AXj7R4r/jfG/fL/buhQSJuo7BDuQxN0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQFp2cHHwHxQgsCdOq1k4xE2j0RtveV6vDE8uekB6Dtdak6z2uQkjt9Tz4MYKzYh65HissExYcRkTUbdi+BFhyrk=</c2pa:manifest></metadata></svg>
