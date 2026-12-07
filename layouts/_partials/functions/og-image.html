@@ -14,9 +14,12 @@
 {{- $done := false -}}
 {{- with or .Params.share_image .Params.cover -}}
   {{- with $.Resources.Get . -}}
-    {{- with .Fill "1200x630 Center jpg q80" -}}
-      {{- $r = dict "url" .Permalink "width" .Width "height" .Height "resource" . -}}
-      {{- $done = true -}}
+    {{- /* An SVG cover can't be cropped by Hugo: set share_image to a PNG export, else the generated image is used. */ -}}
+    {{- if ne .MediaType.SubType "svg" -}}
+      {{- with .Fill "1200x630 Center jpg q80" -}}
+        {{- $r = dict "url" .Permalink "width" .Width "height" .Height "resource" . -}}
+        {{- $done = true -}}
+      {{- end -}}
     {{- end -}}
   {{- end -}}
 {{- end -}}

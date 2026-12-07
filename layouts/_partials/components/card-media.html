@@ -11,12 +11,5 @@
 {{- $img := .image -}}
 {{- $contain := eq .fit "contain" -}}
 {{- $cls := printf "aspect-video w-full %s %s" (cond $contain "object-contain" "object-cover") (or .class "") -}}
-{{- if eq $img.MediaType.SubType "svg" -}}
-  {{- $w := 1600 }}{{ $h := 900 -}}
-  {{- with findRESubmatch `viewBox="[\d.]+ [\d.]+ ([\d.]+) ([\d.]+)"` $img.Content 1 -}}
-    {{- $w = int (float (index (index . 0) 1)) }}{{ $h = int (float (index (index . 0) 2)) -}}
-  {{- end -}}
-  <img src="{{ $img.RelPermalink }}" alt="" width="{{ $w }}" height="{{ $h }}" class="{{ $cls }}" {{ if .eager }}fetchpriority="high"{{ else }}loading="lazy"{{ end }} decoding="async">
-{{- else -}}
-  {{ partial "components/image.html" (dict "image" $img "alt" "" "sizes" (or .sizes "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw") "ratio" (cond $contain "" "16x9") "widths" (slice 480 800 1200) "class" $cls "eager" .eager) }}
-{{- end -}}
+{{- /* image.html serves SVGs unprocessed; ratio and widths only apply to rasters. */ -}}
+{{ partial "components/image.html" (dict "image" $img "alt" "" "sizes" (or .sizes "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw") "ratio" (cond $contain "" "16x9") "widths" (slice 480 800 1200) "class" $cls "eager" .eager) }}
