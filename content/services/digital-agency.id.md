@@ -42,7 +42,7 @@ platforms:
 engagement_models:
   - title: Proyek website
     best_for: website baru atau pembangunan ulang total
-    text: Lingkup dan harga tetap, dikerjakan bertahap dalam sekitar 6 sampai 12 minggu tergantung ukuran.
+    text: Lingkup dan harga tetap, dikerjakan bertahap dalam sekitar 3 sampai 6 minggu tergantung ukuran.
   - title: Retainer pertumbuhan
     best_for: tim yang sudah punya website
     text: Alokasi waktu bulanan untuk strategi, konten, dan pengembangan, ditinjau berdasarkan target leads.

@@ -18,7 +18,7 @@ faq:
   - q: Which channel works best for B2B lead generation in Indonesia?
     a: There is no single best channel. Search (SEO and Google Ads) captures buyers who are already looking, LinkedIn builds trust with decision makers, and WhatsApp is often where conversations actually happen. The website and fast follow-up decide whether any of them produce leads.
   - q: How long does B2B digital marketing take to show results?
-    a: Paid search and ads can bring enquiries within weeks once the website converts well. SEO and content usually take several months to build momentum. A new website project typically takes around 6 to 12 weeks, depending on size.
+    a: Paid search and ads can bring enquiries within weeks once the website converts well. SEO and content usually take several months to build momentum. A new website project typically takes around 3 to 6 weeks, depending on size.
   - q: Do we need a new website before running ads?
     a: If your website doesn't explain who you serve, show proof and make the next step easy, ads mostly pay for visitors who leave. Fix the key pages and the enquiry flow first, then scale ads.
   - q: Should we hire a B2B digital marketing agency or build an in-house team?
@@ -225,7 +225,7 @@ We'll cover this in more depth in a dedicated guide on choosing a B2B agency.
 
 **Cost depends on scope: website work, content volume, ad spend and how much follow-up and reporting you need.** Typical building blocks:
 
-- **Website project:** a fixed scope and price, usually delivered in phases over around 6 to 12 weeks depending on size
+- **Website project:** a fixed scope and price, usually delivered in phases over around 3 to 6 weeks depending on size
 - **Content and SEO:** a monthly rhythm of articles and page improvements, which compounds over months
 - **Paid ads:** media spend plus management, which can bring enquiries within weeks once the website converts
 - **CRM and follow-up:** a one-off set-up, plus automation as volume grows

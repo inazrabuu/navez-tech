@@ -18,7 +18,7 @@ faq:
   - q: Channel apa yang paling efektif untuk lead generation B2B di Indonesia?
     a: Tidak ada satu channel terbaik. Pencarian (SEO dan Google Ads) menjangkau pembeli yang sudah sedang mencari, LinkedIn membangun kepercayaan dengan para pengambil keputusan, dan WhatsApp sering menjadi tempat percakapan sebenarnya terjadi. Website dan follow-up yang cepat menentukan apakah channel-channel itu menghasilkan lead.
   - q: Berapa lama digital marketing B2B mulai menunjukkan hasil?
-    a: Iklan berbayar di pencarian dan media sosial bisa mendatangkan prospek dalam hitungan minggu, asalkan website-nya sudah mampu mengonversi. SEO dan konten biasanya butuh beberapa bulan untuk mulai terasa. Proyek website baru umumnya butuh sekitar 6 sampai 12 minggu, tergantung ukurannya.
+    a: Iklan berbayar di pencarian dan media sosial bisa mendatangkan prospek dalam hitungan minggu, asalkan website-nya sudah mampu mengonversi. SEO dan konten biasanya butuh beberapa bulan untuk mulai terasa. Proyek website baru umumnya butuh sekitar 3 sampai 6 minggu, tergantung ukurannya.
   - q: Apakah kami perlu website baru sebelum menjalankan iklan?
     a: Kalau website Anda belum menjelaskan siapa yang Anda layani, belum menunjukkan bukti, dan belum memudahkan langkah berikutnya, anggaran iklan sebagian besar hanya membayar pengunjung yang lalu pergi. Perbaiki dulu halaman-halaman utama dan alur permintaan masuk, baru perbesar iklan.
   - q: Sebaiknya kami pakai agensi digital marketing B2B atau membangun tim internal?
@@ -225,7 +225,7 @@ Kami akan membahasnya lebih dalam di panduan khusus tentang cara memilih agensi 
 
 **Biaya bergantung pada cakupan: pekerjaan website, volume konten, anggaran iklan, serta seberapa banyak follow-up dan pelaporan yang Anda butuhkan.** Komponen yang umum:
 
-- **Proyek website:** cakupan dan harga tetap, biasanya dikerjakan bertahap selama sekitar 6 sampai 12 minggu tergantung ukurannya
+- **Proyek website:** cakupan dan harga tetap, biasanya dikerjakan bertahap selama sekitar 3 sampai 6 minggu tergantung ukurannya
 - **Konten dan SEO:** ritme bulanan berupa artikel dan perbaikan halaman, yang hasilnya terus bertambah dari bulan ke bulan
 - **Iklan berbayar:** biaya media ditambah pengelolaan, yang bisa mendatangkan prospek dalam hitungan minggu setelah website mampu mengonversi
 - **CRM dan follow-up:** setup satu kali, ditambah otomasi seiring volume bertambah

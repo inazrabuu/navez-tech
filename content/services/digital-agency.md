@@ -42,7 +42,7 @@ platforms:
 engagement_models:
   - title: Website project
     best_for: a new site or a full rebuild
-    text: Fixed scope and price, delivered in phases over roughly 6–12 weeks depending on size.
+    text: Fixed scope and price, delivered in phases over roughly 3–6 weeks depending on size.
   - title: Growth retainer
     best_for: teams that already have a site
     text: A monthly block of strategy, content and development time, reviewed against lead targets.

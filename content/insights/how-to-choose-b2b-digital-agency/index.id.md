@@ -180,7 +180,7 @@ Kami membangun ulang website berdasarkan pertanyaan yang diajukan facility manag
 
 Baca [case study perusahaan konstruksi](/id/studi-kasus/website-dan-ai-agent-perusahaan-konstruksi/) selengkapnya, atau lihat skenarionya di [solusi website B2B penghasil prospek](/id/solusi/website-b2b-penghasil-prospek/). Follow-up dengan AI ini adalah contoh pertemuan marketing dan otomasi, yang dibahas di [agentic AI untuk bisnis](/id/artikel/agentic-ai-untuk-bisnis/).
 
-Cara kerja kami, supaya Anda bisa menguji kami dengan pertanyaan yang sama: proyek website punya cakupan dan harga tetap, dikerjakan bertahap dalam sekitar 6 sampai 12 minggu tergantung ukurannya. Tim yang sudah punya website bisa memakai growth retainer bulanan yang direview terhadap target prospek, atau mulai dari audit singkat dan roadmap. Tim Anda mengubah website lewat CMS, formulir dan WhatsApp masuk ke CRM Anda, analytics menghormati persetujuan sesuai UU PDP, dan website bisa berjalan dalam bahasa Indonesia dan Inggris berdampingan.
+Cara kerja kami, supaya Anda bisa menguji kami dengan pertanyaan yang sama: proyek website punya cakupan dan harga tetap, dikerjakan bertahap dalam sekitar 3 sampai 6 minggu tergantung ukurannya. Tim yang sudah punya website bisa memakai growth retainer bulanan yang direview terhadap target prospek, atau mulai dari audit singkat dan roadmap. Tim Anda mengubah website lewat CMS, formulir dan WhatsApp masuk ke CRM Anda, analytics menghormati persetujuan sesuai UU PDP, dan website bisa berjalan dalam bahasa Indonesia dan Inggris berdampingan.
 
 ## Apa versi singkatnya?
 

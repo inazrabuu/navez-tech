@@ -180,7 +180,7 @@ We rebuilt the website around the questions facility managers and building owner
 
 Read the full [construction case study](/work/construction-website-ai-leads/), or see the scenario in our [B2B website leads use case](/use-cases/b2b-website-leads/). The AI follow-up is a good example of where marketing meets automation, covered in [agentic AI for business](/insights/agentic-ai-for-business/).
 
-How we work, so you can hold us to the same questions: website projects have a fixed scope and price, delivered in phases over roughly 6 to 12 weeks depending on size. Teams that already have a site can take a monthly growth retainer reviewed against lead targets, or start with a short audit and roadmap. Your team edits the site through a CMS, forms and WhatsApp route into your CRM, analytics respect consent under UU PDP, and sites can run in Bahasa Indonesia and English side by side.
+How we work, so you can hold us to the same questions: website projects have a fixed scope and price, delivered in phases over roughly 3 to 6 weeks depending on size. Teams that already have a site can take a monthly growth retainer reviewed against lead targets, or start with a short audit and roadmap. Your team edits the site through a CMS, forms and WhatsApp route into your CRM, analytics respect consent under UU PDP, and sites can run in Bahasa Indonesia and English side by side.
 
 ## What's the short version?
 
